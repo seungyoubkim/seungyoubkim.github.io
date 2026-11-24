@@ -305,3 +305,22 @@
   cursor: pointer;
   transition: transform 0.2s ease;
 }
+
+/* 상세 사례 링크 */
+.case-links {
+  font-size: var(--scale-sm);
+  color: var(--text);
+  margin-bottom: var(--space-sm);
+}
+.case-links a {
+  display: inline-block;
+  margin: 2px 4px 2px 0;
+  padding: 2px 10px;
+  border: 1px solid var(--brand);
+  border-radius: 20px;
+  color: var(--brand);
+  text-decoration: none;
+  font-size: var(--scale-xs);
+  font-weight: var(--weight-bold);
+}
+.case-links a:hover { background: var(--brand); color: #fff; }

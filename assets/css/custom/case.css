@@ -1,0 +1,162 @@
+/* 포트폴리오 상세 사례 페이지 (about.css 위에 얹어서 사용) */
+@import url("/assets/css/custom/about.css");
+
+.case-back {
+  display: inline-block;
+  margin-bottom: var(--space-md);
+  color: var(--text);
+  font-size: var(--scale-sm);
+  text-decoration: none;
+}
+.case-back:hover { color: var(--brand); }
+
+.case-lead {
+  color: var(--title);
+  font-size: var(--scale-base);
+  line-height: 1.7;
+  margin-bottom: var(--space-md);
+}
+
+.case-meta {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  row-gap: 4px;
+  padding: var(--space-sm) 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: var(--space-lg);
+  font-size: var(--scale-sm);
+}
+.case-meta dt { color: var(--text); opacity: 0.8; }
+.case-meta dd { color: var(--title); }
+
+.case-section { margin-top: var(--space-lg); }
+.case-section p {
+  color: var(--text);
+  line-height: 1.75;
+  margin-bottom: var(--space-xs);
+}
+.case-section p strong, .case-section li strong { color: var(--title); }
+
+/* 단계 흐름 (예: MobX → TanStack Query + Context → Zustand) */
+.case-flow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-sm);
+  margin: var(--space-md) 0;
+}
+.case-flow .step {
+  position: relative;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--space-xs);
+  padding: var(--space-sm);
+}
+.case-flow .step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: calc(var(--space-sm) * -1);
+  top: 50%;
+  width: var(--space-sm);
+  height: 1px;
+  background: var(--brand);
+}
+.case-flow .when { font-size: var(--scale-xs); color: var(--text); opacity: 0.8; }
+.case-flow .name { font-weight: var(--weight-bold); color: var(--title); margin: 2px 0 4px; }
+.case-flow .desc { font-size: var(--scale-sm); color: var(--text); line-height: 1.6; }
+
+/* 구조도용 박스 */
+.case-diagram {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--space-xs);
+  padding: var(--space-sm);
+  margin: var(--space-md) 0;
+  font-size: var(--scale-sm);
+}
+.case-diagram .row { display: flex; gap: var(--space-xs); align-items: stretch; flex-wrap: wrap; }
+.case-diagram .row + .row { margin-top: var(--space-xs); }
+.case-diagram .box {
+  flex: 1;
+  min-width: 7rem;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+.case-diagram .box b { display: block; color: var(--title); font-weight: var(--weight-bold); }
+.case-diagram .box span { color: var(--text); font-size: var(--scale-xs); line-height: 1.5; display: block; }
+.case-diagram .cap { color: var(--text); font-size: var(--scale-xs); margin-bottom: 6px; }
+
+/* 비교표 */
+.case-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: var(--space-sm) 0 var(--space-md);
+  font-size: var(--scale-sm);
+}
+.case-table th {
+  text-align: left;
+  color: var(--text);
+  font-weight: var(--weight-bold);
+  padding: 8px 10px 8px 0;
+  border-bottom: 1px solid var(--title);
+}
+.case-table td {
+  color: var(--text);
+  padding: 8px 10px 8px 0;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.6;
+}
+.case-table td:first-child { color: var(--title); font-weight: var(--weight-bold); }
+.case-table tr.pick td { color: var(--title); }
+.case-table tr.pick td:first-child { color: var(--brand); }
+
+.case-note {
+  background: var(--bg2);
+  border-left: 3px solid var(--brand);
+  border-radius: 0 6px 6px 0;
+  padding: var(--space-sm);
+  margin: var(--space-md) 0;
+}
+.case-note p { margin: 0; color: var(--title); }
+
+.case-images {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xs);
+  margin: var(--space-md) 0;
+}
+.case-images img {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--space-xs);
+  margin: 0;
+}
+
+.case-images.phones {
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 30rem;
+}
+
+.case-next {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border);
+  font-size: var(--scale-sm);
+}
+.case-next a { color: var(--title); text-decoration: none; margin-right: var(--space-md); }
+.case-next a:hover { color: var(--brand); }
+
+@media (max-width: 640px) {
+  .case-flow { grid-template-columns: 1fr; }
+  .case-flow .step:not(:last-child)::after { display: none; }
+  .case-images { grid-template-columns: 1fr; }
+  .case-images.phones { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media print {
+  .case-back, .case-next { display: none; }
+  .case-flow .step, .case-diagram, .case-note { break-inside: avoid; }
+}
