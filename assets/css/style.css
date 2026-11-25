@@ -30,13 +30,16 @@
 }
 
 /* Dark theme variables */
-[data-theme="dark"] {
-  --bg: #18181c;
-  --bg2: #23232a;
-  --text: #d6d6d6;
-  --title: #fff;
-  --brand: #3ac9b0;
-  --border: #33343a;
+/* 인쇄할 때는 다크 모드여도 밝은 색으로 나오도록 화면에서만 적용 */
+@media screen {
+  [data-theme="dark"] {
+    --bg: #18181c;
+    --bg2: #23232a;
+    --text: #d6d6d6;
+    --title: #fff;
+    --brand: #3ac9b0;
+    --border: #33343a;
+  }
 }
 
 /* smooth transition on theme switching */
@@ -802,4 +805,18 @@ blockquote > p {
 
 hr {
   margin: var(--space-md) 0;
+}
+
+@media print {
+  .nav {
+    display: none;
+  }
+
+  .footer {
+    display: none;
+  }
+
+  body {
+    background: white;
+  }
 }
