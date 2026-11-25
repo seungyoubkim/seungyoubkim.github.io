@@ -5,7 +5,7 @@
 layout: Post
 permalink: /
 title: About
-custom_css: about
+custom_css: case
 noindex: true
 ---
 

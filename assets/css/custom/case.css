@@ -160,3 +160,101 @@
   .case-back, .case-next { display: none; }
   .case-flow .step, .case-diagram, .case-note { break-inside: avoid; }
 }
+
+/* 주요 업무 아코디언 */
+details.work-detail {
+  margin-top: var(--space-sm);
+}
+details.work-detail > summary,
+details.case > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details.work-detail > summary::-webkit-details-marker,
+details.case > summary::-webkit-details-marker { display: none; }
+details.work-detail > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  color: var(--title);
+  font-size: var(--scale-sm);
+  font-weight: var(--weight-bold);
+}
+details.work-detail > summary::after { content: "펼치기 +"; color: var(--text); font-weight: normal; }
+details.work-detail[open] > summary::after { content: "접기 −"; }
+details.work-detail[open] > summary { margin-bottom: var(--space-sm); }
+details.work-detail > summary:hover,
+details.work-detail > summary:hover::after { color: var(--brand); }
+
+/* 프로젝트별 상세 사례 아코디언 */
+details.case {
+  margin-top: var(--space-sm);
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--brand);
+  border-radius: 0 var(--space-xs) var(--space-xs) 0;
+  padding: 0 var(--space-md);
+  scroll-margin-top: var(--space-md);
+}
+details.case > summary {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  padding: var(--space-sm) 0;
+}
+details.work-detail > summary:focus-visible,
+details.case > summary:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.case-sum { flex: 1; min-width: 0; }
+.case-title {
+  display: block;
+  color: var(--title);
+  font-size: var(--scale-base);
+  font-weight: var(--weight-bold);
+  line-height: 1.45;
+  margin-bottom: 4px;
+}
+.case-sum-lead {
+  display: block;
+  color: var(--text);
+  font-size: var(--scale-sm);
+  line-height: 1.7;
+}
+.case-toggle {
+  flex: none;
+  margin-top: 2px;
+  color: var(--text);
+  font-size: var(--scale-sm);
+  white-space: nowrap;
+}
+.case-toggle::after { content: "사례 보기 +"; }
+details.case[open] .case-toggle::after { content: "접기 −"; }
+details.case > summary:hover .case-title,
+details.case > summary:hover .case-toggle { color: var(--brand); }
+
+.case-body {
+  padding: var(--space-sm) 0 var(--space-md);
+  border-top: 1px solid var(--border);
+}
+.case-body .case-meta { margin-top: 0; }
+.case-body .case-section { margin-top: var(--space-md); }
+.case-body .case-diagram .box, .case-body .case-flow .step { background: var(--bg); }
+.case-body .case-note { background: var(--bg); }
+.case-h {
+  color: var(--title);
+  font-size: var(--scale-base);
+  font-weight: var(--weight-bold);
+  margin: 0 0 var(--space-xs);
+}
+
+@media (max-width: 640px) {
+  details.case { padding: 0 var(--space-sm); }
+  details.case > summary { flex-direction: column; gap: var(--space-xs); }
+  .case-toggle { margin-top: 0; }
+}

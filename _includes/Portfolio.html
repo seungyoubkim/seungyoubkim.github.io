@@ -31,24 +31,6 @@
 </div>
 
 <div class="content-section">
-  <h2 class="section-title">Education</h2>
-  <ul class="simple-list">
-    <li><span class="date-text">현재-</span>한양사이버대학교 재학</li>
-    <li>
-      <span class="date-text">2014.03-2017.02</span>선린인터넷고등학교
-      웹운영과(현 소프트웨어과) 졸업
-    </li>
-  </ul>
-</div>
-
-<div class="content-section">
-  <h2 class="section-title">Certificate</h2>
-  <ul class="simple-list">
-    <li><span class="date-text">2026.06</span>SQL 개발자 (SQLD)</li>
-  </ul>
-</div>
-
-<div class="content-section">
   <h2 class="section-title">Work Experience</h2>
 
   <div class="content-item">
@@ -68,37 +50,36 @@
       </h4>
       <p class="sub-item-desc">
         기술 전문성으로 조직 성과와 동료의 직무 역량 향상을 이끌 인원을 뽑는
-        마이다스그룹의 사내 기술 리더 제도. 기술 연구 및 교육 담당
+        마이다스그룹의 사내 기술 리더 제도.
       </p>
-      <p class="case-links">
-        상세 사례
-        <a href="/portfolio/ai-productivity"
-          >AI 개발 방식 정착과 사내 기술 교육</a
-        >
-      </p>
-      <ul class="simple-list">
-        <li>
-          <strong>사내 디자인 시스템 구축 참여</strong>
-          <ul class="nested-list">
-            <li>
-              사내 B2B 제품군의 UI 일관성을 위한 공통 디자인 시스템 구축에 참여.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>AI 도구 실무 적용 연구 및 전사 교육</strong>
-          <ul class="nested-list">
-            <li>
-              AI 개발 도입 초기부터 Claude Code, Cursor, Bolt 등 AI 도구의 실무
-              적용 방안을 연구하고, 전사 개발·비개발 직군 대상 교육 진행.
-            </li>
-            <li>
-              기술 연구 내용을 전사에 발표하고, 지속 가능하고 일관된 AI 활용을
-              위한 사내 AI 활용 가이드를 작성·배포.
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <details class="work-detail">
+        <summary>주요 업무</summary>
+        <ul class="simple-list">
+          <li>
+            <strong>사내 디자인 시스템 구축 참여</strong>
+            <ul class="nested-list">
+              <li>
+                사내 B2B 제품군의 UI 일관성을 위한 공통 디자인 시스템 구축에
+                참여.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>AI 도구 실무 적용 연구 및 전사 교육</strong>
+            <ul class="nested-list">
+              <li>
+                AI 개발 도입 초기부터 Claude Code, Cursor, Bolt 등 AI 도구의
+                실무 적용 방안을 연구하고, 전사 개발·비개발 직군 대상 교육 진행.
+              </li>
+              <li>
+                기술 연구 내용을 전사에 발표하고, 지속 가능하고 일관된 AI 활용을
+                위한 사내 AI 활용 가이드를 작성·배포.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      {% include case-list.html project="tpi" %}
     </div>
 
     <hr class="content-divider" />
@@ -110,12 +91,6 @@
       </h4>
       <p class="sub-item-desc">
         소통, 전략, 성찰 기반의 역량 강화 B2B 코칭 서비스
-      </p>
-      <p class="case-links">
-        상세 사례
-        <a href="/portfolio/newrrow">웹·앱 하이브리드 구조와 AI 롤플레잉</a>
-        <a href="/portfolio/state-management">상태 관리 구조의 변화</a>
-        <a href="/portfolio/ai-productivity">AI 개발 방식 정착</a>
       </p>
       <div class="sub-item-tech-stack">
         <span class="sub-item-tech-stack-badge">React</span>
@@ -154,90 +129,94 @@
         />
       </div>
 
-      <ul class="simple-list">
-        <li>
-          <strong>8명 규모 FE 파트 리드</strong>
-          <ul class="nested-list">
-            <li>
-              파트의 업무 관리와 기술 의사결정을 맡고, 코드 리뷰를 팀의 기본
-              흐름으로 정착.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>핵심 역량 강화 기능(소통, 전략, 성찰) 구현</strong>
-          <ul class="nested-list">
-            <li>
-              <strong>소통 (WebRTC 기반 AI 롤플레잉):</strong> WebRTC를 활용하여
-              웹캠 및 마이크 기반의 실시간 화상/음성 통화 환경 구축. 특정
-              협업/면접 시나리오에 맞춰 AI와 실시간으로 대화하며 커뮤니케이션
-              역량을 훈련하는 기능 개발 및 훈련 종료 후 대화 내용 기반 피드백
-              리포트 제공 기능 구현.
-            </li>
-            <li>
-              <strong>전략 (목표 및 일정 관리):</strong> 단기/장기 업무 및
-              목표를 체계적으로 관리할 수 있는 할 일 기능 및 다양한 세부 기능을
-              통해 사용자의 전략적 시간 관리 및 업무 효율성 향상 지원.
-            </li>
-            <li>
-              <strong>성찰 (채팅 기반 AI 회고):</strong> AI와의 대화형
-              인터페이스를 통해 하루의 일과와 감정을 기록하는 회고 기능 개발.
-              지속적인 성찰 경험을 제공하여 사용자의 메타인지 강화 및 회고
-              습관화 유도.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>인프라 및 아키텍처 설계</strong>
-          <ul class="nested-list">
-            <li>
-              모바일 환경의 배포 리스크를 줄이고 공통 디자인 시스템을 효율적으로
-              적용하기 위해, React 웹을 React Native 셸 앱의 웹뷰로 띄우는
-              하이브리드 구조로 설계해 웹·앱 화면 코드를 단일화.
-            </li>
-            <li>
-              중복 코드 제거 및 효율적인 프로젝트 관리를 위해 MonoRepo 방식을
-              도입하여 개발 환경 구축.
-            </li>
-            <li>
-              Context API 기반 전역 상태 구조에서 값이 바뀔 때마다 구독 컴포넌트
-              전체가 다시 렌더링되는 문제를 해결하기 위해, 인증 처리 등 꼭
-              필요한 전역 상태만 Context로 유지하고 도메인별 전역 상태는 Zustand
-              셀렉터 구독 기반으로 재설계해, 상태를 사용하는 컴포넌트만 다시
-              렌더링되도록 개선.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>AI 기반 팀 개발 생산성 향상</strong>
-          <ul class="nested-list">
-            <li>
-              <strong>Cursor IDE 및 문서 중앙화:</strong> 파편화된 도메인 지식과
-              코드 컨벤션을 레포지토리 내 Markdown 파일로 통합하고 Cursor
-              Rules로 연동. AI의 도메인 맞춤형 코드 생성 정확도를 높이고 팀 내
-              문서 접근성을 개선.
-            </li>
-            <li>
-              <strong>Figma MCP 도입:</strong> 피그마 디자인 파일을 리액트
-              코드로 빠르게 변환하는 파이프라인을 구축하여 UI 개발 소요 시간
-              단축.
-            </li>
-            <li>
-              <strong>Playwright MCP 도입:</strong> 테스트 시나리오를 바탕으로
-              한 E2E 테스트를 구축해 주요 흐름의 회귀 검증을 자동화.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>운영 안정성 확보</strong>
-          <ul class="nested-list">
-            <li>
-              Sentry를 도입해 운영 환경의 에러를 수집·추적하는 모니터링 체계
-              구축.
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <details class="work-detail">
+        <summary>주요 업무</summary>
+        <ul class="simple-list">
+          <li>
+            <strong>8명 규모 FE 파트 리드</strong>
+            <ul class="nested-list">
+              <li>
+                파트의 업무 관리와 기술 의사결정을 맡고, 코드 리뷰를 팀의 기본
+                흐름으로 정착.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>핵심 역량 강화 기능(소통, 전략, 성찰) 구현</strong>
+            <ul class="nested-list">
+              <li>
+                <strong>소통 (WebRTC 기반 AI 롤플레잉):</strong> WebRTC를
+                활용하여 웹캠 및 마이크 기반의 실시간 화상/음성 통화 환경 구축.
+                특정 협업/면접 시나리오에 맞춰 AI와 실시간으로 대화하며
+                커뮤니케이션 역량을 훈련하는 기능 개발 및 훈련 종료 후 대화 내용
+                기반 피드백 리포트 제공 기능 구현.
+              </li>
+              <li>
+                <strong>전략 (목표 및 일정 관리):</strong> 단기/장기 업무 및
+                목표를 체계적으로 관리할 수 있는 할 일 기능 및 다양한 세부
+                기능을 통해 사용자의 전략적 시간 관리 및 업무 효율성 향상 지원.
+              </li>
+              <li>
+                <strong>성찰 (채팅 기반 AI 회고):</strong> AI와의 대화형
+                인터페이스를 통해 하루의 일과와 감정을 기록하는 회고 기능 개발.
+                지속적인 성찰 경험을 제공하여 사용자의 메타인지 강화 및 회고
+                습관화 유도.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>인프라 및 아키텍처 설계</strong>
+            <ul class="nested-list">
+              <li>
+                모바일 환경의 배포 리스크를 줄이고 공통 디자인 시스템을
+                효율적으로 적용하기 위해, React 웹을 React Native 셸 앱의 웹뷰로
+                띄우는 하이브리드 구조로 설계해 웹·앱 화면 코드를 단일화.
+              </li>
+              <li>
+                중복 코드 제거 및 효율적인 프로젝트 관리를 위해 MonoRepo 방식을
+                도입하여 개발 환경 구축.
+              </li>
+              <li>
+                Context API 기반 전역 상태 구조에서 값이 바뀔 때마다 구독
+                컴포넌트 전체가 다시 렌더링되는 문제를 해결하기 위해, 인증 처리
+                등 꼭 필요한 전역 상태만 Context로 유지하고 도메인별 전역 상태는
+                Zustand 셀렉터 구독 기반으로 재설계해, 상태를 사용하는
+                컴포넌트만 다시 렌더링되도록 개선.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>AI 기반 팀 개발 생산성 향상</strong>
+            <ul class="nested-list">
+              <li>
+                <strong>Cursor IDE 및 문서 중앙화:</strong> 파편화된 도메인
+                지식과 코드 컨벤션을 레포지토리 내 Markdown 파일로 통합하고
+                Cursor Rules로 연동. AI의 도메인 맞춤형 코드 생성 정확도를
+                높이고 팀 내 문서 접근성을 개선.
+              </li>
+              <li>
+                <strong>Figma MCP 도입:</strong> 피그마 디자인 파일을 리액트
+                코드로 빠르게 변환하는 파이프라인을 구축하여 UI 개발 소요 시간
+                단축.
+              </li>
+              <li>
+                <strong>Playwright MCP 도입:</strong> 테스트 시나리오를 바탕으로
+                한 E2E 테스트를 구축해 주요 흐름의 회귀 검증을 자동화.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>운영 안정성 확보</strong>
+            <ul class="nested-list">
+              <li>
+                Sentry를 도입해 운영 환경의 에러를 수집·추적하는 모니터링 체계
+                구축.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      {% include case-list.html project="newrrow" %}
     </div>
 
     <hr class="content-divider" />
@@ -249,11 +228,6 @@
       </h4>
       <p class="sub-item-desc">
         올바른 습관화를 통해 역량 상승에 도움을 주는 B2B 습관화 서비스
-      </p>
-      <p class="case-links">
-        상세 사례
-        <a href="/portfolio/old-newrrow">앱 기술 선정과 0에서 1까지</a>
-        <a href="/portfolio/state-management">상태 관리 구조의 변화</a>
       </p>
       <div class="sub-item-tech-stack">
         <span class="sub-item-tech-stack-badge">React Native</span>
@@ -277,72 +251,77 @@
           src="/assets/img/portfolio/old-newrrow-3.png"
         />
       </div>
-      <ul class="simple-list">
-        <li>
-          <strong>3명 규모 FE 파트 리드</strong>
-          <ul class="nested-list">
-            <li>
-              앱 설계와 네이티브 기능 연동 등 핵심 기능 대부분을 직접 구현하며
-              파트의 업무 관리와 기술 의사결정 담당.
-            </li>
-            <li>
-              게시판 CRUD와 인증을 직접 구현해 보는 FE 신규 입사자 온보딩 과제를
-              설계하고, 결과물 코드 리뷰로 피드백 진행.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong
-            >React Native 기반 모바일 앱 구축 및 네이티브 기능 구현</strong
-          >
-          <ul class="nested-list">
-            <li>
-              웹 프론트엔드 개발자들이 단기간에 iOS·Android 앱을 함께 만들어야
-              하는 상황에서 React Native, Ionic, Flutter를 비교 검토. 앱 전용
-              서비스라는 조건에서 사용자 경험과 커뮤니티 규모를 우선해 React
-              Native 선정.
-            </li>
-            <li>
-              사진/동영상 촬영 및 업로드, 푸시 알림 등 필수 네이티브 기능을
-              안정적으로 연동 및 구현하여 앱 사용성 강화.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>디자인 시스템 구축을 통한 UI 개발 효율화</strong>
-          <ul class="nested-list">
-            <li>
-              빠르고 일관된 UI 개발 및 수정을 위해 제품 내 공통 컴포넌트들을
-              디자인 시스템으로 우선 구축. 이를 통해 신규 기능 추가 시 디자인 및
-              개발 소요 시간을 단축하고 시각적 일관성 확보.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>인프라 및 시스템 안정성 확보</strong>
-          <ul class="nested-list">
-            <li>
-              <strong>CodePush 도입:</strong> JS 영역 핫픽스를 앱 스토어 심사
-              없이 당일 배포할 수 있는 체계를 구축해 빠른 배포 사이클과 안정성
-              확보.
-            </li>
-            <li>
-              <strong>백엔드 API 직접 구현:</strong> 간단한 백엔드 API는
-              Nest.js로 직접 구현해 프론트엔드 개발 병목을 최소화.
-            </li>
-            <li>
-              <strong>프론트/백엔드 모델 공유:</strong> Node.js 기반 백엔드와
-              프론트엔드 간의 데이터 모델을 공통 레포지토리로 공유하는 시스템을
-              구축하여, 타입 및 모델 일관성을 유지하고 휴먼 에러 방지.
-            </li>
-            <li>
-              <strong>상태 관리 효율화:</strong> TanStack Query 구조를 도입해
-              서버 상태와 클라이언트 상태를 분리하고, 남은 전역 상태는 별도
-              라이브러리 없이 Context API로 관리.
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <details class="work-detail">
+        <summary>주요 업무</summary>
+        <ul class="simple-list">
+          <li>
+            <strong>3명 규모 FE 파트 리드</strong>
+            <ul class="nested-list">
+              <li>
+                앱 설계와 네이티브 기능 연동 등 핵심 기능 대부분을 직접 구현하며
+                파트의 업무 관리와 기술 의사결정 담당.
+              </li>
+              <li>
+                게시판 CRUD와 인증을 직접 구현해 보는 FE 신규 입사자 온보딩
+                과제를 설계하고, 결과물 코드 리뷰로 피드백 진행.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong
+              >React Native 기반 모바일 앱 구축 및 네이티브 기능 구현</strong
+            >
+            <ul class="nested-list">
+              <li>
+                웹 프론트엔드 개발자들이 단기간에 iOS·Android 앱을 함께 만들어야
+                하는 상황에서 React Native, Ionic, Flutter를 비교 검토. 앱 전용
+                서비스라는 조건에서 사용자 경험과 커뮤니티 규모를 우선해 React
+                Native 선정.
+              </li>
+              <li>
+                사진/동영상 촬영 및 업로드, 푸시 알림 등 필수 네이티브 기능을
+                안정적으로 연동 및 구현하여 앱 사용성 강화.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>디자인 시스템 구축을 통한 UI 개발 효율화</strong>
+            <ul class="nested-list">
+              <li>
+                빠르고 일관된 UI 개발 및 수정을 위해 제품 내 공통 컴포넌트들을
+                디자인 시스템으로 우선 구축. 이를 통해 신규 기능 추가 시 디자인
+                및 개발 소요 시간을 단축하고 시각적 일관성 확보.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>인프라 및 시스템 안정성 확보</strong>
+            <ul class="nested-list">
+              <li>
+                <strong>CodePush 도입:</strong> JS 영역 핫픽스를 앱 스토어 심사
+                없이 당일 배포할 수 있는 체계를 구축해 빠른 배포 사이클과 안정성
+                확보.
+              </li>
+              <li>
+                <strong>백엔드 API 직접 구현:</strong> 간단한 백엔드 API는
+                Nest.js로 직접 구현해 프론트엔드 개발 병목을 최소화.
+              </li>
+              <li>
+                <strong>프론트/백엔드 모델 공유:</strong> Node.js 기반 백엔드와
+                프론트엔드 간의 데이터 모델을 공통 레포지토리로 공유하는
+                시스템을 구축하여, 타입 및 모델 일관성을 유지하고 휴먼 에러
+                방지.
+              </li>
+              <li>
+                <strong>상태 관리 효율화:</strong> TanStack Query 구조를 도입해
+                서버 상태와 클라이언트 상태를 분리하고, 남은 전역 상태는 별도
+                라이브러리 없이 Context API로 관리.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      {% include case-list.html project="old-newrrow" %}
     </div>
 
     <hr class="content-divider" />
@@ -355,10 +334,6 @@
       <p class="sub-item-desc">
         기업의 조건에 맞는 인재 매칭 및 검증/평가를 지원하는 B2B 채용 관리
         솔루션(ATS)
-      </p>
-      <p class="case-links">
-        상세 사례
-        <a href="/portfolio/state-management">상태 관리 구조의 변화</a>
       </p>
       <div class="sub-item-tech-stack">
         <span class="sub-item-tech-stack-badge">Next.js</span>
@@ -373,73 +348,79 @@
         <img class="product-image" src="/assets/img/portfolio/ats-2.png" />
         <img class="product-image" src="/assets/img/portfolio/ats-3.png" />
       </div>
-      <ul class="simple-list">
-        <li>
-          <strong>채용 담당자 핵심 기능 개발</strong>
-          <ul class="nested-list">
-            <li>포지션 조회·생성과 전형 진행 칸반보드 등 핵심 기능 개발.</li>
-            <li>
-              react-dnd로 지원자 카드를 끌어 전형 단계를 옮길 수 있게 해, 채용
-              담당자가 진행 상황을 쉽게 관리하도록 구현.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>B2B 멀티 테넌트 구조 및 상태 관리 아키텍처 설계</strong>
-          <ul class="nested-list">
-            <li>
-              각 기업(테넌트)별 독립적인 도메인 환경을 지원하는 라우팅 및 인증
-              구조 설계.
-            </li>
-            <li>
-              프론트엔드 비즈니스 로직의 복잡도를 낮추기 위해 Repository · Model
-              · Store · Hooks 계층으로 역할을 나눈 MobX 상태 관리 구조 설계.
-              Store에 로직이 몰리지 않도록 화면 단위 로직은 커스텀 훅으로 분리.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>인증 및 권한 관리 시스템 구현</strong>
-          <ul class="nested-list">
-            <li>
-              JWT 토큰의 생명주기 및 갱신 로직을 중앙화하여 끊김 없는 사용자
-              경험 제공.
-            </li>
-            <li>
-              기업 계정, 관리자, 포지션 담당자, 평가자 등 복잡한 계층형 사용자
-              역할에 따른 접근 권한 제어 유틸리티를 직접 설계하여, 라우팅 및 UI
-              컴포넌트 노출 여부를 안전하게 관리.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>Slate.js 기반 커스텀 에디터 모듈 개발 및 공유</strong>
-          <ul class="nested-list">
-            <li>
-              높은 렌더링 자유도와 데이터 파싱의 이점을 위해 JSON 블록 기반의
-              Slate.js를 도입하여 자체 커스텀 리치 텍스트 에디터 모듈 구현.
-            </li>
-            <li>
-              ATS에서 작성된 포지션 기술서가 B2C 서비스(잡다) 플랫폼에 동일하게
-              렌더링 되어야 하는 요구사항을 충족하기 위해, 에디터 모듈을 별도로
-              라이브러리화 하여 구축. 타 서비스와의 호환성을 위해 의존성을
-              최소화하여 성공적으로 제공.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>서버리스 인프라 기반 배포 및 테스트</strong>
-          <ul class="nested-list">
-            <li>
-              Serverless 프레임워크를 도입하여 SSR 환경을 서버리스 방식으로
-              호스팅 및 운영하여 인프라 관리 리소스 절감.
-            </li>
-            <li>
-              Playwright 기반 E2E 테스트를 도입해 주요 흐름의 회귀 검증 자동화.
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <details class="work-detail">
+        <summary>주요 업무</summary>
+        <ul class="simple-list">
+          <li>
+            <strong>채용 담당자 핵심 기능 개발</strong>
+            <ul class="nested-list">
+              <li>포지션 조회·생성과 전형 진행 칸반보드 등 핵심 기능 개발.</li>
+              <li>
+                react-dnd로 지원자 카드를 끌어 전형 단계를 옮길 수 있게 해, 채용
+                담당자가 진행 상황을 쉽게 관리하도록 구현.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>B2B 멀티 테넌트 구조 및 상태 관리 아키텍처 설계</strong>
+            <ul class="nested-list">
+              <li>
+                각 기업(테넌트)별 독립적인 도메인 환경을 지원하는 라우팅 및 인증
+                구조 설계.
+              </li>
+              <li>
+                프론트엔드 비즈니스 로직의 복잡도를 낮추기 위해 Repository ·
+                Model · Store · Hooks 계층으로 역할을 나눈 MobX 상태 관리 구조
+                설계. Store에 로직이 몰리지 않도록 화면 단위 로직은 커스텀
+                훅으로 분리.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>인증 및 권한 관리 시스템 구현</strong>
+            <ul class="nested-list">
+              <li>
+                JWT 토큰의 생명주기 및 갱신 로직을 중앙화하여 끊김 없는 사용자
+                경험 제공.
+              </li>
+              <li>
+                기업 계정, 관리자, 포지션 담당자, 평가자 등 복잡한 계층형 사용자
+                역할에 따른 접근 권한 제어 유틸리티를 직접 설계하여, 라우팅 및
+                UI 컴포넌트 노출 여부를 안전하게 관리.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>Slate.js 기반 커스텀 에디터 모듈 개발 및 공유</strong>
+            <ul class="nested-list">
+              <li>
+                높은 렌더링 자유도와 데이터 파싱의 이점을 위해 JSON 블록 기반의
+                Slate.js를 도입하여 자체 커스텀 리치 텍스트 에디터 모듈 구현.
+              </li>
+              <li>
+                ATS에서 작성된 포지션 기술서가 B2C 서비스(잡다) 플랫폼에
+                동일하게 렌더링 되어야 하는 요구사항을 충족하기 위해, 에디터
+                모듈을 별도로 라이브러리화 하여 구축. 타 서비스와의 호환성을
+                위해 의존성을 최소화하여 성공적으로 제공.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>서버리스 인프라 기반 배포 및 테스트</strong>
+            <ul class="nested-list">
+              <li>
+                Serverless 프레임워크를 도입하여 SSR 환경을 서버리스 방식으로
+                호스팅 및 운영하여 인프라 관리 리소스 절감.
+              </li>
+              <li>
+                Playwright 기반 E2E 테스트를 도입해 주요 흐름의 회귀 검증
+                자동화.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      {% include case-list.html project="ats" %}
     </div>
   </div>
 
@@ -479,45 +460,49 @@
           src="/assets/img/portfolio/opensurvey-analytics-3.jpg"
         />
       </div>
-      <ul class="simple-list">
-        <li>
-          <strong>대용량 데이터 시각화 및 DnD 인터랙션 구현</strong>
-          <ul class="nested-list">
-            <li>
-              설문 결과 데이터를 사용자가 자유롭게 배치하고 교차 분석할 수
-              있도록 react-dnd 기반의 DnD 인터렉션 모듈 구현.
-            </li>
-            <li>
-              복잡한 설문 결과 데이터 구조에 따른 레이아웃 렌더링 및 고급 분석
-              결과 시각화 컴포넌트 개발.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>백엔드 통합 배포 아키텍처 대응</strong>
-          <ul class="nested-list">
-            <li>
-              사내에 구축된 배포 및 모니터링 인프라 환경을 활용하기 위해 Spring
-              Boot 기반 백엔드 애플리케이션 내에 프론트엔드 빌드 결과물을
-              통합하여 서빙하는 단일 서버 아키텍처 구축.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>개발 환경 초기 세팅 및 팀 개발 협업 문화 도입</strong>
-          <ul class="nested-list">
-            <li>
-              프로젝트 초기 Webpack 빌드 시스템 세팅, 전체적인 아키텍처 및 공통
-              UI 컴포넌트 설계 주도.
-            </li>
-            <li>
-              동료 프론트엔드 개발자와의 협업 효율을 높이기 위해 ESLint,
-              Prettier를 최초 도입하고 코드 컨벤션을 정의하여 코드 품질 및
-              일관성 확보.
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <details class="work-detail">
+        <summary>주요 업무</summary>
+        <ul class="simple-list">
+          <li>
+            <strong>대용량 데이터 시각화 및 DnD 인터랙션 구현</strong>
+            <ul class="nested-list">
+              <li>
+                설문 결과 데이터를 사용자가 자유롭게 배치하고 교차 분석할 수
+                있도록 react-dnd 기반의 DnD 인터렉션 모듈 구현.
+              </li>
+              <li>
+                복잡한 설문 결과 데이터 구조에 따른 레이아웃 렌더링 및 고급 분석
+                결과 시각화 컴포넌트 개발.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>백엔드 통합 배포 아키텍처 대응</strong>
+            <ul class="nested-list">
+              <li>
+                사내에 구축된 배포 및 모니터링 인프라 환경을 활용하기 위해
+                Spring Boot 기반 백엔드 애플리케이션 내에 프론트엔드 빌드
+                결과물을 통합하여 서빙하는 단일 서버 아키텍처 구축.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>개발 환경 초기 세팅 및 팀 개발 협업 문화 도입</strong>
+            <ul class="nested-list">
+              <li>
+                프로젝트 초기 Webpack 빌드 시스템 세팅, 전체적인 아키텍처 및
+                공통 UI 컴포넌트 설계 주도.
+              </li>
+              <li>
+                동료 프론트엔드 개발자와의 협업 효율을 높이기 위해 ESLint,
+                Prettier를 최초 도입하고 코드 컨벤션을 정의하여 코드 품질 및
+                일관성 확보.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      {% include case-list.html project="open-analytics" %}
     </div>
 
     <hr class="content-divider" />
@@ -547,47 +532,51 @@
           src="/assets/img/portfolio/opensurvey-editor.png"
         />
       </div>
-      <ul class="simple-list">
-        <li>
-          <strong>전반적인 프론트엔드 개발 및 협업 주도</strong>
-          <ul class="nested-list">
-            <li>
-              프로젝트의 전반적인 프론트엔드 개발을 주도하며 기획자, 디자이너 등
-              타 직군과 직접 커뮤니케이션.
-            </li>
-            <li>
-              요구사항 정의, 기능 구현 방향 설정, 개발 일정 조율 등을 주도적으로
-              수행하여 원활한 제품 런칭에 기여.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>글로벌 서비스 대응 및 반응형 UI 구축</strong>
-          <ul class="nested-list">
-            <li>
-              react-intl 라이브러리를 도입해 다국어 처리 시스템을 구축하여
-              글로벌 서비스 기반 마련.
-            </li>
-            <li>
-              미디어 쿼리를 적극 활용하여 다양한 디바이스 환경에 대응하는 반응형
-              웹 UI 구현.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>타 서비스와의 호환성을 고려한 공통 모듈 설계</strong>
-          <ul class="nested-list">
-            <li>
-              오픈서베이 생태계 내 다른 외부 프로젝트에서도 공통으로 사용되어야
-              하는 GNB 헤더를 순수 자바스크립트로 별도 개발.
-            </li>
-            <li>
-              프레임워크 종속성을 제거하고 모듈화하여 타 서비스에 쉽게 연동하고
-              유지보수할 수 있는 구조 설계.
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <details class="work-detail">
+        <summary>주요 업무</summary>
+        <ul class="simple-list">
+          <li>
+            <strong>전반적인 프론트엔드 개발 및 협업 주도</strong>
+            <ul class="nested-list">
+              <li>
+                프로젝트의 전반적인 프론트엔드 개발을 주도하며 기획자, 디자이너
+                등 타 직군과 직접 커뮤니케이션.
+              </li>
+              <li>
+                요구사항 정의, 기능 구현 방향 설정, 개발 일정 조율 등을
+                주도적으로 수행하여 원활한 제품 런칭에 기여.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>글로벌 서비스 대응 및 반응형 UI 구축</strong>
+            <ul class="nested-list">
+              <li>
+                react-intl 라이브러리를 도입해 다국어 처리 시스템을 구축하여
+                글로벌 서비스 기반 마련.
+              </li>
+              <li>
+                미디어 쿼리를 적극 활용하여 다양한 디바이스 환경에 대응하는
+                반응형 웹 UI 구현.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>타 서비스와의 호환성을 고려한 공통 모듈 설계</strong>
+            <ul class="nested-list">
+              <li>
+                오픈서베이 생태계 내 다른 외부 프로젝트에서도 공통으로
+                사용되어야 하는 GNB 헤더를 순수 자바스크립트로 별도 개발.
+              </li>
+              <li>
+                프레임워크 종속성을 제거하고 모듈화하여 타 서비스에 쉽게
+                연동하고 유지보수할 수 있는 구조 설계.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      {% include case-list.html project="opensurvey-diy" %}
     </div>
 
     <hr class="content-divider" />
@@ -617,37 +606,43 @@
           src="/assets/img/portfolio/opensurvey-beluga-2.jpg"
         />
       </div>
-      <ul class="simple-list">
-        <li>
-          <strong>사내 최초 React 도입 및 프론트엔드 아키텍처 기반 마련</strong>
-          <ul class="nested-list">
-            <li>
-              사내 서비스 중 최초로 React 기반의 SPA 환경을 구축하며 프론트엔드
-              기술 스택 전환을 주도.
-            </li>
-            <li>
-              초기 Webpack 빌드 환경 세팅, Mobx 상태 관리 구조 설계, 컴포넌트
-              분리 기준 등을 정립하여 향후 진행된 사내 React 프로젝트들의 표준
-              아키텍처 기반을 다짐.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>대용량 데이터 그리드 최적화 및 UI/UX 개선</strong>
-          <ul class="nested-list">
-            <li>
-              방대한 설문 및 고객 데이터를 다루는 백오피스 특성에 맞춰 AG Grid
-              라이브러리를 도입, 복잡한 데이터 테이블을 빠르게 렌더링하고 쉽게
-              필터링/정렬 등을 구현할 수 있도록 최적화.
-            </li>
-            <li>
-              React-Bootstrap을 기반으로 사내 백오피스 요구사항에 맞게 UI
-              컴포넌트를 커스터마이징하여 운영팀의 업무 효율 및 사용성 향상에
-              기여.
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <details class="work-detail">
+        <summary>주요 업무</summary>
+        <ul class="simple-list">
+          <li>
+            <strong
+              >사내 최초 React 도입 및 프론트엔드 아키텍처 기반 마련</strong
+            >
+            <ul class="nested-list">
+              <li>
+                사내 서비스 중 최초로 React 기반의 SPA 환경을 구축하며
+                프론트엔드 기술 스택 전환을 주도.
+              </li>
+              <li>
+                초기 Webpack 빌드 환경 세팅, Mobx 상태 관리 구조 설계, 컴포넌트
+                분리 기준 등을 정립하여 향후 진행된 사내 React 프로젝트들의 표준
+                아키텍처 기반을 다짐.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>대용량 데이터 그리드 최적화 및 UI/UX 개선</strong>
+            <ul class="nested-list">
+              <li>
+                방대한 설문 및 고객 데이터를 다루는 백오피스 특성에 맞춰 AG Grid
+                라이브러리를 도입, 복잡한 데이터 테이블을 빠르게 렌더링하고 쉽게
+                필터링/정렬 등을 구현할 수 있도록 최적화.
+              </li>
+              <li>
+                React-Bootstrap을 기반으로 사내 백오피스 요구사항에 맞게 UI
+                컴포넌트를 커스터마이징하여 운영팀의 업무 효율 및 사용성 향상에
+                기여.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      {% include case-list.html project="beluga" %}
     </div>
 
     <hr class="content-divider" />
@@ -679,43 +674,47 @@
           src="/assets/img/portfolio/opensurvey-landing-3.png"
         />
       </div>
-      <ul class="simple-list">
-        <li>
-          <strong>크로스 브라우징 및 반응형 웹 퍼블리싱 주도</strong>
-          <ul class="nested-list">
-            <li>
-              다양한 환경의 방문자를 고려하여 IE8 환경까지 지원하도록 크로스
-              브라우징 처리.
-            </li>
-            <li>
-              Media Query를 활용하여 PC, 태블릿, 모바일 등 다양한 디바이스
-              환경에 최적화된 반응형 UI/UX 구현.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>마케팅 데이터 트래킹 환경 세팅 및 UI 인터랙션 구현</strong>
-          <ul class="nested-list">
-            <li>
-              Google Analytics 및 Facebook Pixel을 연동하여 랜딩 페이지 내
-              사용자 유입 및 행동 데이터 트래킹 환경 구축.
-            </li>
-            <li>
-              CSS3 Animation을 활용하여 랜딩 페이지 내 시각적 요소 및 부드러운
-              인터랙션을 구현하여 사용자 경험 향상.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>독립적인 프론트엔드 구축 역량 확보</strong>
-          <ul class="nested-list">
-            <li>
-              첫 단독 신규 구축 프로젝트로, 마크업부터 스타일링, 인터랙션
-              구현까지 전체 퍼블리싱 및 프론트엔드 구축 과정을 단독으로 수행.
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <details class="work-detail">
+        <summary>주요 업무</summary>
+        <ul class="simple-list">
+          <li>
+            <strong>크로스 브라우징 및 반응형 웹 퍼블리싱 주도</strong>
+            <ul class="nested-list">
+              <li>
+                다양한 환경의 방문자를 고려하여 IE8 환경까지 지원하도록 크로스
+                브라우징 처리.
+              </li>
+              <li>
+                Media Query를 활용하여 PC, 태블릿, 모바일 등 다양한 디바이스
+                환경에 최적화된 반응형 UI/UX 구현.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>마케팅 데이터 트래킹 환경 세팅 및 UI 인터랙션 구현</strong>
+            <ul class="nested-list">
+              <li>
+                Google Analytics 및 Facebook Pixel을 연동하여 랜딩 페이지 내
+                사용자 유입 및 행동 데이터 트래킹 환경 구축.
+              </li>
+              <li>
+                CSS3 Animation을 활용하여 랜딩 페이지 내 시각적 요소 및 부드러운
+                인터랙션을 구현하여 사용자 경험 향상.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>독립적인 프론트엔드 구축 역량 확보</strong>
+            <ul class="nested-list">
+              <li>
+                첫 단독 신규 구축 프로젝트로, 마크업부터 스타일링, 인터랙션
+                구현까지 전체 퍼블리싱 및 프론트엔드 구축 과정을 단독으로 수행.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      {% include case-list.html project="opensurvey-landing" %}
     </div>
   </div>
 
@@ -752,37 +751,59 @@
           src="/assets/img/portfolio/travelhow-2.jpg"
         />
       </div>
-      <ul class="simple-list">
-        <li>
-          <strong>React 기반 서비스 유지보수 및 트러블슈팅</strong>
-          <ul class="nested-list">
-            <li>
-              Flux 기반 React 웹앱과 Android·Objective-C 네이티브 셸 앱의
-              코드베이스를 파악하고 안정적인 유지보수 담당.
-            </li>
-            <li>
-              서비스 운영 중 발생하는 버그를 수정하고 UI/UX 개선을 위한 간단한
-              신규 기능 추가 작업 수행.
-            </li>
-          </ul>
-        </li>
-        <li>
-          <strong>컴포넌트 기반 아키텍처에 대한 이해도 확보</strong>
-          <ul class="nested-list">
-            <li>
-              실무 환경에서 React의 컴포넌트 기반 프론트엔드 구축 방식과 Flux
-              상태 관리 패턴을 직접 경험하며 프론트엔드 기술 스택에 대한 기반
-              지식 습득.
-            </li>
-            <li>
-              레거시 코드 분석 및 디버깅을 통해 서비스 안정성을 높이는 유지보수
-              역량 강화.
-            </li>
-          </ul>
-        </li>
-      </ul>
+      <details class="work-detail">
+        <summary>주요 업무</summary>
+        <ul class="simple-list">
+          <li>
+            <strong>React 기반 서비스 유지보수 및 트러블슈팅</strong>
+            <ul class="nested-list">
+              <li>
+                Flux 기반 React 웹앱과 Android·Objective-C 네이티브 셸 앱의
+                코드베이스를 파악하고 안정적인 유지보수 담당.
+              </li>
+              <li>
+                서비스 운영 중 발생하는 버그를 수정하고 UI/UX 개선을 위한 간단한
+                신규 기능 추가 작업 수행.
+              </li>
+            </ul>
+          </li>
+          <li>
+            <strong>컴포넌트 기반 아키텍처에 대한 이해도 확보</strong>
+            <ul class="nested-list">
+              <li>
+                실무 환경에서 React의 컴포넌트 기반 프론트엔드 구축 방식과 Flux
+                상태 관리 패턴을 직접 경험하며 프론트엔드 기술 스택에 대한 기반
+                지식 습득.
+              </li>
+              <li>
+                레거시 코드 분석 및 디버깅을 통해 서비스 안정성을 높이는
+                유지보수 역량 강화.
+              </li>
+            </ul>
+          </li>
+        </ul>
+      </details>
+      {% include case-list.html project="travelhow" %}
     </div>
   </div>
+</div>
+
+<div class="content-section">
+  <h2 class="section-title">Education</h2>
+  <ul class="simple-list">
+    <li><span class="date-text">현재-</span>한양사이버대학교 재학</li>
+    <li>
+      <span class="date-text">2014.03-2017.02</span>선린인터넷고등학교
+      웹운영과(현 소프트웨어과) 졸업
+    </li>
+  </ul>
+</div>
+
+<div class="content-section">
+  <h2 class="section-title">Certificate</h2>
+  <ul class="simple-list">
+    <li><span class="date-text">2026.06</span>SQL 개발자 (SQLD)</li>
+  </ul>
 </div>
 
 <div id="image-modal" class="image-modal">
@@ -832,4 +853,36 @@
       }
     });
   });
+</script>
+
+<script>
+  // 주소의 #case-... 로 들어오거나 링크를 누르면 해당 사례를 펼침
+  (function () {
+    function openFromHash() {
+      if (!location.hash || location.hash.indexOf("#case-") !== 0) return;
+      var el = document.getElementById(location.hash.slice(1));
+      if (el && el.tagName === "DETAILS") {
+        el.open = true;
+        el.scrollIntoView({ block: "start" });
+      }
+    }
+    document.addEventListener("DOMContentLoaded", openFromHash);
+    window.addEventListener("hashchange", openFromHash);
+    // 인쇄할 때는 모든 사례를 펼침
+    window.addEventListener("beforeprint", function () {
+      document
+        .querySelectorAll("details.case, details.work-detail")
+        .forEach(function (d) {
+          d.dataset.wasOpen = d.open;
+          d.open = true;
+        });
+    });
+    window.addEventListener("afterprint", function () {
+      document
+        .querySelectorAll("details.case, details.work-detail")
+        .forEach(function (d) {
+          d.open = d.dataset.wasOpen === "true";
+        });
+    });
+  })();
 </script>

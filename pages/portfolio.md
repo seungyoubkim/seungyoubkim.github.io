@@ -3,7 +3,7 @@ title: "Portfolio"
 layout: Post
 content-type: "static"
 permalink: /portfolio
-custom_css: about
+custom_css: case
 noindex: true
 hide_title: true
 ---

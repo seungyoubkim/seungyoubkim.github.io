@@ -62,6 +62,10 @@ footer:
     text: "Credits"
 
 # Collections
+# 포트폴리오 상세 사례 (_cases/*.md). 페이지로 따로 만들지 않고 Portfolio.html에서 불러옴
+collections:
+  cases:
+    output: false
 # collections:
 #   notes:
 #     output: true
