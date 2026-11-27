@@ -161,33 +161,17 @@
   .case-flow .step, .case-diagram, .case-note { break-inside: avoid; }
 }
 
-/* 주요 업무 아코디언 */
-details.work-detail {
-  margin-top: var(--space-sm);
-}
-details.work-detail > summary,
+/* 프로젝트 제목과 기술 배지 사이 간격 */
+.sub-item-title { margin-bottom: 12px; }
+
+/* 주요 업무: 사례 아래에 펼쳐서 표시 */
+.work-detail { margin-top: var(--space-md); }
+
 details.case > summary {
   list-style: none;
   cursor: pointer;
 }
-details.work-detail > summary::-webkit-details-marker,
 details.case > summary::-webkit-details-marker { display: none; }
-details.work-detail > summary {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 10px 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  color: var(--title);
-  font-size: var(--scale-sm);
-  font-weight: var(--weight-bold);
-}
-details.work-detail > summary::after { content: "펼치기 +"; color: var(--text); font-weight: normal; }
-details.work-detail[open] > summary::after { content: "접기 −"; }
-details.work-detail[open] > summary { margin-bottom: var(--space-sm); }
-details.work-detail > summary:hover,
-details.work-detail > summary:hover::after { color: var(--brand); }
 
 /* 프로젝트별 상세 사례 아코디언 */
 details.case {
@@ -205,7 +189,6 @@ details.case > summary {
   gap: var(--space-md);
   padding: var(--space-sm) 0;
 }
-details.work-detail > summary:focus-visible,
 details.case > summary:focus-visible {
   outline: 2px solid var(--brand);
   outline-offset: 4px;

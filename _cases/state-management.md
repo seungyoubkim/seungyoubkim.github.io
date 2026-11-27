@@ -2,7 +2,7 @@
 title: "상태 관리 구조의 변화: MobX에서 TanStack Query, Zustand까지"
 summary: "세 번의 신규 프로젝트에서 상태 관리 구조를 매번 다시 설계했습니다. 그때마다 팀의 상황과 기술의 성숙도, 서비스 규모를 따져 구조를 정했고, 앞 프로젝트에서 드러난 한계를 다음 설계에 반영했습니다."
 project: newrrow
-order: 1
+order: 2
 ---
 
 <div class="case-section">
@@ -18,12 +18,12 @@ order: 1
     <div class="desc">사내 표준이던 MobX로 Repository · Model · Store · Hooks 역할 분리</div>
   </div>
   <div class="step">
-    <div class="when">2022 · (구)뉴로우</div>
+    <div class="when">2022 · 습관 형성 앱</div>
     <div class="name">TanStack Query + Context</div>
     <div class="desc">검증된 서버 상태 도구로 전환하고, 남은 상태는 Context로</div>
   </div>
   <div class="step">
-    <div class="when">2023 · 뉴로우</div>
+    <div class="when">2023 · 역량 교육 플랫폼</div>
     <div class="name">TanStack Query + Zustand</div>
     <div class="desc">규모가 커지며 생긴 Context의 리렌더링 문제를 Zustand로 해결</div>
   </div>
@@ -50,8 +50,8 @@ order: 1
 </div>
 
 <div class="case-section">
-  <h4 class="case-h">해결 과정 2. (구)뉴로우: 서버 상태는 React Query에 맡기다</h4>
-  <p>(구)뉴로우를 시작할 무렵에는 React Query(현 TanStack Query)가 업계에서 널리 쓰이며 충분히 검증된 기술이 되어 있었습니다. ATS에서 직접 짜던 서버 데이터 관리 코드를 대부분 대신해 줄 수 있었습니다.</p>
+  <h4 class="case-h">해결 과정 2. 습관 형성 앱: 서버 상태는 React Query에 맡기다</h4>
+  <p>습관 형성 앱을 시작할 무렵에는 React Query(현 TanStack Query)가 업계에서 널리 쓰이며 충분히 검증된 기술이 되어 있었습니다. ATS에서 직접 짜던 서버 데이터 관리 코드를 대부분 대신해 줄 수 있었습니다.</p>
 
   <table class="case-table">
     <tr><th>ATS에서 직접 관리하던 것</th><th>React Query가 대신하는 것</th></tr>
@@ -66,8 +66,8 @@ order: 1
 </div>
 
 <div class="case-section">
-  <h4 class="case-h">해결 과정 3. 뉴로우: 규모가 키운 Context의 한계</h4>
-  <p>같은 원칙으로 뉴로우를 시작했지만, 화면과 기능이 늘어나면서 문제가 드러났습니다. Context 값 하나만 바뀌어도 그 Context를 구독하는 컴포넌트가 모두 다시 렌더링됐습니다. React.memo는 props 변화만 막기 때문에 Context 변경으로 생기는 렌더링은 막을 수 없었습니다.</p>
+  <h4 class="case-h">해결 과정 3. 역량 교육 플랫폼: 규모가 키운 Context의 한계</h4>
+  <p>같은 원칙으로 역량 교육 플랫폼을 시작했지만, 화면과 기능이 늘어나면서 문제가 드러났습니다. Context 값 하나만 바뀌어도 그 Context를 구독하는 컴포넌트가 모두 다시 렌더링됐습니다. React.memo는 props 변화만 막기 때문에 Context 변경으로 생기는 렌더링은 막을 수 없었습니다.</p>
 
   <table class="case-table">
     <tr><th>검토한 방법</th><th>장점</th><th>한계</th></tr>
