@@ -23,7 +23,7 @@ project_label: "LLM 기반 역량 교육 플랫폼"
     <div class="box"><b>LLM 약 1초</b><span>응답 생성</span></div>
     <div class="box"><b>TTS 약 1초</b><span>음성 합성 후 재생</span></div>
   </div>
-  <div class="cap" style="margin-top:12px">개선 후: 말하는 동안 이미 처리</div>
+  <div class="cap">개선 후: 말하는 동안 이미 처리</div>
   <div class="row">
     <div class="box"><b>발화 중</b><span>500ms 단위로 음성을 WebSocket으로 전송</span></div>
     <div class="box"><b>STT</b><span>들어오는 대로 변환해, 발화가 끝나면 거의 바로 텍스트 완성</span></div>

@@ -22,7 +22,7 @@ project_label: "LLM 기반 역량 교육 플랫폼"
     <div class="box"><b>응답 전체 수신</b><span>그동안 화면은 로딩만</span></div>
     <div class="box"><b>한 글자씩 출력</b><span>받은 뒤에야 보이기 시작</span></div>
   </div>
-  <div class="cap" style="margin-top:12px">개선 후: 받는 대로 판단하고 그리기</div>
+  <div class="cap">개선 후: 받는 대로 판단하고 그리기</div>
   <div class="row">
     <div class="box"><b>스트림 열기</b><span>HTTP 연결을 열어 두고 데이터를 조각으로 수신</span></div>
     <div class="box"><b>타입 판단</b><span>들어온 조각의 타입을 먼저 확인</span></div>

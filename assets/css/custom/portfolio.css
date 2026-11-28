@@ -147,3 +147,60 @@
 }
 
 @media (prefers-reduced-motion: reduce) { .pf-gallery.shift-next .product-image, .pf-gallery.shift-prev .product-image { animation: none; } }
+
+/* =========================================
+   사례 본문 여백 정리 (세로 리듬 통일)
+   ========================================= */
+.pf details.case .case-body { padding: 16px 0 28px; }
+.pf details.case .case-body > * { margin-top: 0; margin-bottom: 0; }
+.pf details.case .case-body > * + * { margin-top: 32px; }
+
+/* 섹션 안: 제목 → 본문 → 부가 요소 */
+.pf details.case .case-body .case-section > * { margin-top: 0; margin-bottom: 0; }
+.pf details.case .case-body .case-section > * + * { margin-top: 12px; }
+.pf details.case .case-body .case-h { font-size: 17px; line-height: 1.45; margin: 0; }
+.pf details.case .case-body .case-section p { font-size: 15.5px; line-height: 1.75; margin-bottom: 0; }
+.pf details.case .case-body .case-section > .case-table,
+.pf details.case .case-body .case-section > .case-diagram,
+.pf details.case .case-body .case-section > .case-table + p,
+.pf details.case .case-body .case-section > .case-diagram + p,
+.pf details.case .case-body .case-section > .case-diagram + ul,
+.pf details.case .case-body .case-section > .case-table + ul,
+.pf details.case .case-body .case-section > .case-flow,
+.pf details.case .case-body .case-section > .case-flow + p,
+.pf details.case .case-body .case-section > .case-flow + ul { margin-top: 20px; }
+.pf details.case .case-body .simple-list { margin-bottom: 0; padding-left: 1.2em; }
+.pf details.case .case-body .simple-list li { font-size: 15.5px; line-height: 1.7; margin-bottom: 8px; }
+.pf details.case .case-body .simple-list li:last-child { margin-bottom: 0; }
+
+/* 다이어그램 */
+.pf details.case .case-body .case-diagram { padding: 20px; border-radius: 12px; }
+.pf details.case .case-body .case-diagram .cap { margin: 0 0 10px; }
+.pf details.case .case-body .case-diagram .row + .cap { margin-top: 20px; }
+.pf details.case .case-body .case-diagram .row + .row { margin-top: 10px; }
+.pf details.case .case-body .case-diagram .box { padding: 12px 14px; }
+.pf details.case .case-body .case-diagram .box b { margin-bottom: 4px; }
+
+/* 단계 흐름 */
+.pf details.case .case-body .case-flow { margin-top: 0; margin-bottom: 0; gap: 16px; }
+.pf details.case .case-body .case-flow .step { padding: 16px 18px; }
+.pf details.case .case-body .case-flow .step:not(:last-child)::after { right: -16px; width: 16px; }
+
+/* 표 */
+.pf details.case .case-body .case-table { margin-bottom: 0; }
+.pf details.case .case-body .case-table th { padding: 10px 14px 10px 0; }
+.pf details.case .case-body .case-table td { padding: 12px 14px 12px 0; font-size: 14.5px; }
+
+/* 회고 노트 */
+.pf details.case .case-body .case-note { margin: 0; padding: 20px 24px; }
+.pf details.case .case-body > .case-note { margin-top: 32px; }
+.pf details.case .case-body .case-note p { font-size: 15.5px; line-height: 1.75; }
+
+/* 표: 셀 배경이 있어 텍스트가 가장자리에 붙지 않도록 좌우 여백 */
+.pf details.case .case-body .case-table th,
+.pf details.case .case-body .case-table td { padding-left: 16px; padding-right: 16px; }
+
+/* 섹션 밖에 놓인 시각 요소(흐름도·다이어그램·표)도 앞 글과 간격 확보 */
+.pf details.case .case-body > .case-flow,
+.pf details.case .case-body > .case-diagram,
+.pf details.case .case-body > .case-table { margin-top: 24px; }
