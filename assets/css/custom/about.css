@@ -51,7 +51,7 @@
 }
 
 /* 모바일 환경 대응 반응형 레이아웃 */
-@media (max-width: 768px) {
+/* @media (max-width: 768px) {
   .profile-container {
     flex-direction: column;
     align-items: center;
@@ -60,7 +60,7 @@
   .profile-image {
     width: 180px;
   }
-}
+} */
 
 
 /* =========================================
@@ -305,7 +305,6 @@
   cursor: pointer;
   transition: transform 0.2s ease;
 }
-
 /* 상세 사례 링크 */
 .case-links {
   font-size: var(--scale-sm);
