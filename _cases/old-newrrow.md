@@ -6,7 +6,7 @@ order: 1
 rank: 3
 short: "첫 앱의 기술 선정과 사내 도입"
 highlight: "앱 경험 없는 팀의 첫 앱"
-project_label: "SNS형 습관 형성 앱"
+project_label: "신규 입사자 온보딩 앱"
 ---
 
 <div class="case-section">
@@ -55,7 +55,7 @@ project_label: "SNS형 습관 형성 앱"
   <h4 class="case-h">성과</h4>
   <ul class="simple-list">
     <li>앱 개발 경험이 없던 웹 개발자 4명으로 <strong>iOS·Android 앱을 하나의 코드로 개발</strong>했습니다.</li>
-    <li>정식 출시 전, <strong>마이다스그룹 공채 2회의 신규 입사자 온보딩 프로젝트에 도입</strong>되어 약 50명의 신규 입사자가 사용했습니다.</li>
+    <li>마이다스그룹 <strong>사내 신규 입사자 온보딩 프로그램에 도입</strong>되어, 총 100여 명이 온보딩 기간 동안 매일 사용했습니다.</li>
     <li>CodePush로 JS 영역의 수정을 <strong>스토어 심사 없이 당일 배포</strong>할 수 있게 되어, 운영 중에도 빠르게 대응할 수 있었습니다.</li>
     <li>디자인 시스템과 온보딩 과제로 <strong>여러 명이 같은 구조와 컨벤션으로 개발</strong>하는 기반을 만들었습니다.</li>
     <li>이때 정리한 기술 검토 방식과 서버 상태 분리 구조는 다음 프로젝트인 역량 교육 플랫폼 설계의 출발점이 됐습니다.</li>

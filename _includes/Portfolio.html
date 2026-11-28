@@ -34,7 +34,8 @@
       </div>
       <div class="pf-value">
         <p>
-          항상 <strong>왜</strong>에 대해 질문하고 고민해야 한다고 생각합니다.
+          항상 스스로 <strong>왜</strong>에 대해 질문하고 고민해야 한다고
+          생각합니다.
         </p>
       </div>
       <div class="pf-value">
@@ -43,6 +44,7 @@
     </div>
   </section>
 
+  {% comment %} 주요 사례 바로가기 (사용 안 함)
   <!-- 3. 주요 사례 바로가기 -->
   <section class="pf-section">
     <h2 class="pf-title">Case Study</h2>
@@ -61,6 +63,7 @@
       {%- endfor %}
     </div>
   </section>
+  {% endcomment %}
 
   <!-- 4. 기술 -->
   <section class="pf-section">
@@ -130,7 +133,7 @@
       <article class="pf-proj">
         <div class="pf-proj-meta">
           <p class="pf-period">2023.09 – 2025.10</p>
-          <p class="pf-role">FE 파트 리드 · 8명</p>
+          <p class="pf-role">Frontend Developer,<br />FE Part Lead</p>
           <div class="pf-stack">
             <span>React</span><span>React Native</span><span>TypeScript</span
             ><span>TanStack Query</span><span>Zustand</span><span>SCSS</span
@@ -148,18 +151,66 @@
           </div>
           <div class="pf-slider">
             <div class="pf-gallery" aria-label="웹 3장, 앱 3장 화면">
-              <img class="product-image" src="/assets/img/portfolio/newrrow-communication-training.jpg" alt="웹 AI 롤플레잉 소통 훈련" />
-              <img class="product-image" src="/assets/img/portfolio/newrrow-retrospect.jpg" alt="웹 AI 채팅형 회고" />
-              <img class="product-image" src="/assets/img/portfolio/newrrow-todo.jpg" alt="웹 목표·일정 관리" />
-              <img class="product-image mobile" src="/assets/img/portfolio/newrrow-mobile-home.jpg" alt="앱 홈" />
-              <img class="product-image mobile" src="/assets/img/portfolio/newrrow-mobile-retrospect.jpg" alt="앱 AI 회고" />
-              <img class="product-image mobile" src="/assets/img/portfolio/newrrow-mobile-todo.jpg" alt="앱 업무 계획" />
+              <img
+                class="product-image"
+                src="/assets/img/portfolio/newrrow-communication-training.jpg"
+                alt="웹 AI 롤플레잉 소통 훈련"
+              />
+              <img
+                class="product-image"
+                src="/assets/img/portfolio/newrrow-retrospect.jpg"
+                alt="웹 AI 채팅형 회고"
+              />
+              <img
+                class="product-image"
+                src="/assets/img/portfolio/newrrow-todo.jpg"
+                alt="웹 목표·일정 관리"
+              />
+              <img
+                class="product-image mobile"
+                src="/assets/img/portfolio/newrrow-mobile-home.jpg"
+                alt="앱 홈"
+              />
+              <img
+                class="product-image mobile"
+                src="/assets/img/portfolio/newrrow-mobile-retrospect.jpg"
+                alt="앱 AI 회고"
+              />
+              <img
+                class="product-image mobile"
+                src="/assets/img/portfolio/newrrow-mobile-todo.jpg"
+                alt="앱 업무 계획"
+              />
             </div>
-            <button type="button" class="pf-car-btn prev" aria-label="이전 화면">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <button
+              type="button"
+              class="pf-car-btn prev"
+              aria-label="이전 화면"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                <path
+                  d="M15 5L8 12L15 19"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
             </button>
-            <button type="button" class="pf-car-btn next" aria-label="다음 화면">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <button
+              type="button"
+              class="pf-car-btn next"
+              aria-label="다음 화면"
+            >
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+                <path
+                  d="M9 5L16 12L9 19"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
             </button>
           </div>
           <ul class="pf-list">
@@ -195,7 +246,7 @@
       <article class="pf-proj">
         <div class="pf-proj-meta">
           <p class="pf-period">2022.08 – 2023.08</p>
-          <p class="pf-role">FE 파트 리드 · 4명</p>
+          <p class="pf-role">Frontend Developer,<br />FE Part Lead</p>
           <div class="pf-stack">
             <span>React Native</span><span>TypeScript</span
             ><span>TanStack Query</span><span>styled-components</span
@@ -203,7 +254,7 @@
           </div>
         </div>
         <div class="pf-proj-body">
-          <h4>그룹 내 미션 인증을 공유하는 SNS형 습관 형성 앱 신규 개발</h4>
+          <h4>습관 형성 기반 신규 입사자 온보딩 앱 신규 개발</h4>
           <p class="pf-proj-desc">
             입사 교육을 따로 운영하기 어려운 규모의 기업을 위해, 미션과 올바른
             습관화로 신규 입사자의 온보딩을 돕는 서비스. 그룹원끼리 미션 인증을
@@ -211,8 +262,8 @@
             프로젝트였습니다.
           </p>
           <div class="pf-result">
-            <strong>마이다스그룹 공채 2회</strong>의 신규 입사자 온보딩
-            프로젝트에 도입되어 <strong>약 100명</strong>의 인원이 매일 사용
+            마이다스그룹 <strong>사내 신규 입사자 온보딩 프로그램</strong>에
+            도입, <strong>총 100여 명</strong>이 온보딩 기간 동안 매일 사용
           </div>
           <div class="pf-gallery phones">
             <img
@@ -260,6 +311,7 @@
       <article class="pf-proj">
         <div class="pf-proj-meta">
           <p class="pf-period">2021.08 – 2022.07</p>
+          <p class="pf-role">Frontend Developer</p>
           <div class="pf-stack">
             <span>Next.js</span><span>TypeScript</span><span>MobX</span
             ><span>SCSS</span><span>Webpack</span><span>Playwright</span>
@@ -332,79 +384,159 @@
       <p class="pf-company-desc">
         소비자 데이터 수집 및 분석을 위한 웹 서비스 전반의 FE 개발
       </p>
-        <article class="pf-proj">
-          <div class="pf-proj-meta">
-            <p class="pf-period">2019.01 – 2020.03</p>
-            <div class="pf-stack"><span>React</span><span>Less</span><span>MobX</span><span>Webpack</span></div>
+      <article class="pf-proj">
+        <div class="pf-proj-meta">
+          <p class="pf-period">2019.01 – 2020.03</p>
+          <p class="pf-role">Frontend Developer</p>
+          <div class="pf-stack">
+            <span>React</span><span>Less</span><span>MobX</span
+            ><span>Webpack</span>
           </div>
-          <div class="pf-proj-body">
-            <h4>설문 결과 분석·시각화 서비스 신규 개발</h4>
-            <p class="pf-proj-desc">설문 응답 결과를 시각화하고 분석을 제공하는 서비스</p>
-            <div class="pf-gallery">
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-analytics-1.jpg" alt="설문 결과 분석 서비스" />
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-analytics-2.jpg" alt="설문 결과 분석 서비스 2" />
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-analytics-3.jpg" alt="설문 결과 분석 서비스 3" />
-            </div>
-            <ul class="pf-list">
-            <li><strong>react-dnd</strong> 기반 교차 분석 모듈과 <strong>대용량 데이터 시각화</strong> 컴포넌트 개발</li>
-            <li>프론트엔드 빌드 결과물을 Spring Boot에 통합해 서빙하는 구조 구성</li>
-            </ul>
+        </div>
+        <div class="pf-proj-body">
+          <h4>설문 결과 분석·시각화 서비스 신규 개발</h4>
+          <p class="pf-proj-desc">
+            설문 응답 결과를 시각화하고 분석을 제공하는 서비스
+          </p>
+          <div class="pf-gallery">
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-analytics-1.jpg"
+              alt="설문 결과 분석 서비스"
+            />
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-analytics-2.jpg"
+              alt="설문 결과 분석 서비스 2"
+            />
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-analytics-3.jpg"
+              alt="설문 결과 분석 서비스 3"
+            />
           </div>
-        </article>
-        <article class="pf-proj">
-          <div class="pf-proj-meta">
-            <p class="pf-period">2018.02 – 2019.01</p>
-          <p class="pf-role">FE 개발 주도</p>
-            <div class="pf-stack"><span>React</span><span>Less</span><span>MobX</span><span>Webpack</span></div>
+          <ul class="pf-list">
+            <li>
+              <strong>react-dnd</strong> 기반 교차 분석 모듈과
+              <strong>대용량 데이터 시각화</strong> 컴포넌트 개발
+            </li>
+            <li>
+              프론트엔드 빌드 결과물을 Spring Boot에 통합해 서빙하는 구조 구성
+            </li>
+          </ul>
+        </div>
+      </article>
+      <article class="pf-proj">
+        <div class="pf-proj-meta">
+          <p class="pf-period">2018.02 – 2019.01</p>
+          <p class="pf-role">Frontend Developer</p>
+          <div class="pf-stack">
+            <span>React</span><span>Less</span><span>MobX</span
+            ><span>Webpack</span>
           </div>
-          <div class="pf-proj-body">
-            <h4>개인 고객용 설문 제작·관리 서비스 신규 개발</h4>
-            <p class="pf-proj-desc">개인 고객이 직접 설문을 만들고 관리하는 서비스</p>
-            <div class="pf-gallery">
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-diy.jpg" alt="설문 제작 서비스" />
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-editor.png" alt="설문 편집 화면" />
-            </div>
-            <ul class="pf-list">
-            <li>react-intl로 <strong>다국어 처리</strong> 체계 구축, 반응형 UI 구현</li>
-            <li>프레임워크에 의존하지 않는 <strong>공통 GNB를 순수 JavaScript</strong>로 만들어 여러 서비스에서 재사용</li>
-            </ul>
+        </div>
+        <div class="pf-proj-body">
+          <h4>개인 고객용 설문 제작·관리 서비스 신규 개발</h4>
+          <p class="pf-proj-desc">
+            개인 고객이 직접 설문을 만들고 관리하는 서비스. 프론트엔드 개발 주도
+          </p>
+          <div class="pf-gallery">
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-diy.jpg"
+              alt="설문 제작 서비스"
+            />
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-editor.png"
+              alt="설문 편집 화면"
+            />
           </div>
-        </article>
-        <article class="pf-proj">
-          <div class="pf-proj-meta">
-            <p class="pf-period">2018.01 – 2018.07</p>
-            <div class="pf-stack"><span>React</span><span>Less</span><span>MobX</span><span>Webpack</span></div>
+          <ul class="pf-list">
+            <li>
+              react-intl로 <strong>다국어 처리</strong> 체계 구축, 반응형 UI
+              구현
+            </li>
+            <li>
+              프레임워크에 의존하지 않는
+              <strong>공통 GNB를 순수 JavaScript</strong>로 만들어 여러
+              서비스에서 재사용
+            </li>
+          </ul>
+        </div>
+      </article>
+      <article class="pf-proj">
+        <div class="pf-proj-meta">
+          <p class="pf-period">2018.01 – 2018.07</p>
+          <p class="pf-role">Frontend Developer</p>
+          <div class="pf-stack">
+            <span>React</span><span>Less</span><span>MobX</span
+            ><span>Webpack</span>
           </div>
-          <div class="pf-proj-body">
-            <h4>사내 백오피스 React SPA 개편</h4>
-            <p class="pf-proj-desc">사내 운영팀의 대규모 설문 데이터 생성과 관리를 지원하는 백오피스</p>
-            <div class="pf-gallery">
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-beluga-1.png" alt="사내 백오피스" />
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-beluga-2.jpg" alt="사내 백오피스 2" />
-            </div>
-            <ul class="pf-list">
-            <li><strong>사내 첫 React SPA</strong> 아키텍처 설계, 이후 사내 React 프로젝트의 기반으로 사용</li>
-            </ul>
+        </div>
+        <div class="pf-proj-body">
+          <h4>사내 백오피스 React SPA 개편</h4>
+          <p class="pf-proj-desc">
+            사내 운영팀의 대규모 설문 데이터 생성과 관리를 지원하는 백오피스
+          </p>
+          <div class="pf-gallery">
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-beluga-1.png"
+              alt="사내 백오피스"
+            />
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-beluga-2.jpg"
+              alt="사내 백오피스 2"
+            />
           </div>
-        </article>
-        <article class="pf-proj">
-          <div class="pf-proj-meta">
-            <p class="pf-period">2017.11 – 2018.01</p>
-            <div class="pf-stack"><span>HTML5</span><span>CSS3</span><span>jQuery</span></div>
+          <ul class="pf-list">
+            <li>
+              <strong>사내 첫 React SPA</strong> 아키텍처 설계, 이후 사내 React
+              프로젝트의 기반으로 사용
+            </li>
+          </ul>
+        </div>
+      </article>
+      <article class="pf-proj">
+        <div class="pf-proj-meta">
+          <p class="pf-period">2017.11 – 2018.01</p>
+          <p class="pf-role">Frontend Developer</p>
+          <div class="pf-stack">
+            <span>HTML5</span><span>CSS3</span><span>jQuery</span>
           </div>
-          <div class="pf-proj-body">
-            <h4>서비스·기업 소개 랜딩 페이지 신규 개발</h4>
-            <p class="pf-proj-desc">서비스와 기업을 소개하는 랜딩 페이지</p>
-            <div class="pf-gallery">
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-landing-1.png" alt="서비스 소개 랜딩 페이지" />
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-landing-2.png" alt="서비스 소개 랜딩 페이지 2" />
-              <img class="product-image" src="/assets/img/portfolio/opensurvey-landing-3.png" alt="서비스 소개 랜딩 페이지 3" />
-            </div>
-            <ul class="pf-list">
-            <li>첫 단독 신규 구축. <strong>IE8까지 크로스 브라우징</strong>, 반응형, GA·Facebook Pixel 연동</li>
-            </ul>
+        </div>
+        <div class="pf-proj-body">
+          <h4>오픈서베이 서비스·기업 소개 랜딩 페이지 신규 개발</h4>
+          <p class="pf-proj-desc">
+            오픈서베이의 서비스와 기업을 소개하는 랜딩 페이지
+          </p>
+          <div class="pf-gallery">
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-landing-1.png"
+              alt="서비스 소개 랜딩 페이지"
+            />
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-landing-2.png"
+              alt="서비스 소개 랜딩 페이지 2"
+            />
+            <img
+              class="product-image"
+              src="/assets/img/portfolio/opensurvey-landing-3.png"
+              alt="서비스 소개 랜딩 페이지 3"
+            />
           </div>
-        </article>
+          <ul class="pf-list">
+            <li>
+              첫 단독 신규 구축. <strong>IE8까지 크로스 브라우징</strong>,
+              반응형, GA·Facebook Pixel 연동
+            </li>
+          </ul>
+        </div>
+      </article>
     </div>
 
     <!-- 트래포트 -->
@@ -416,13 +548,15 @@
       <article class="pf-proj">
         <div class="pf-proj-meta">
           <p class="pf-period">2016.08 – 2017.08</p>
+          <p class="pf-role">Frontend Developer</p>
           <div class="pf-stack">
             <span>React</span><span>Flux</span><span>Webpack</span
             ><span>Android</span><span>Objective-C</span>
           </div>
         </div>
         <div class="pf-proj-body">
-          <h4>항공·호텔·액티비티 예약 서비스 웹·앱 유지보수</h4>
+          <h4>트래블하우 웹·앱 유지보수</h4>
+          <p class="pf-proj-desc">항공·호텔·액티비티 예약 서비스</p>
           <div class="pf-gallery phones">
             <img
               class="product-image mobile"
@@ -440,9 +574,6 @@
               네이티브 앱에 웹뷰를 띄운 <strong>하이브리드 앱</strong>에서 Flux
               기반 React 웹과 Android·Objective-C 네이티브 셸 앱 유지보수
             </li>
-            <li>
-              운영 중 발생하는 버그 수정과 UI/UX 개선을 위한 신규 기능 추가
-            </li>
           </ul>
           {% include case-list.html project="travelhow" %}
         </div>
@@ -450,37 +581,74 @@
     </div>
   </section>
 
-  <!-- 6. 학력·자격 -->
-  <section class="pf-section pf-two">
-    <div>
-      <h2 class="pf-title">Education</h2>
-      <ul class="pf-plain">
-        <li><span>재학 중</span>한양사이버대학교</li>
-        <li>
-          <span>2014.03 – 2017.02</span>선린인터넷고등학교 웹운영과(현
-          소프트웨어과) 졸업
-        </li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="pf-title">Certificate</h2>
-      <ul class="pf-plain">
-        <li><span>2026.06</span>SQL 개발자 (SQLD)</li>
-      </ul>
-    </div>
+  <!-- 6. 학력 -->
+  <section class="pf-section">
+    <h2 class="pf-title">Education</h2>
+    <ul class="pf-plain">
+      <li><span>재학 중</span>한양사이버대학교</li>
+      <li>
+        <span>2014.03 – 2017.02</span>선린인터넷고등학교 웹운영과(현
+        소프트웨어과) 졸업
+      </li>
+    </ul>
+  </section>
+
+  <!-- 7. 자격 -->
+  <section class="pf-section">
+    <h2 class="pf-title">Certificate</h2>
+    <ul class="pf-plain">
+      <li><span>2026.06</span>SQL 개발자 (SQLD)</li>
+    </ul>
   </section>
 </div>
 
-<div id="image-modal" class="image-modal" role="dialog" aria-modal="true" aria-label="확대 이미지">
-  <svg class="modal-close" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="button" aria-label="닫기">
-    <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<div
+  id="image-modal"
+  class="image-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-label="확대 이미지"
+>
+  <svg
+    class="modal-close"
+    width="24"
+    height="24"
+    viewBox="0 0 24 24"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+    role="button"
+    aria-label="닫기"
+  >
+    <path
+      d="M6 6L18 18M18 6L6 18"
+      stroke="currentColor"
+      stroke-width="1"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
   </svg>
   <button type="button" class="modal-nav modal-prev" aria-label="이전 이미지">
-    <svg viewBox="0 0 24 24" width="28" height="28" fill="none"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+      <path
+        d="M15 5L8 12L15 19"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
   </button>
   <img class="modal-content" id="zoomed-image" alt="" />
   <button type="button" class="modal-nav modal-next" aria-label="다음 이미지">
-    <svg viewBox="0 0 24 24" width="28" height="28" fill="none"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none">
+      <path
+        d="M9 5L16 12L9 19"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
   </button>
   <p class="modal-count" aria-live="polite"></p>
 </div>
@@ -509,19 +677,33 @@
     }
     function open(img) {
       var box = img.closest(".pf-proj-body, .product-image-box");
-      group = box ? Array.prototype.slice.call(box.querySelectorAll(".product-image")) : [img];
+      group = box
+        ? Array.prototype.slice.call(box.querySelectorAll(".product-image"))
+        : [img];
       show(group.indexOf(img));
       modal.classList.add("active");
     }
-    function close() { modal.classList.remove("active"); }
+    function close() {
+      modal.classList.remove("active");
+    }
 
     document.querySelectorAll(".product-image").forEach(function (img) {
-      img.addEventListener("click", function () { open(img); });
+      img.addEventListener("click", function () {
+        open(img);
+      });
     });
-    prevBtn.addEventListener("click", function (e) { e.stopPropagation(); show(index - 1); });
-    nextBtn.addEventListener("click", function (e) { e.stopPropagation(); show(index + 1); });
+    prevBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      show(index - 1);
+    });
+    nextBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      show(index + 1);
+    });
     closeBtn.addEventListener("click", close);
-    modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) close();
+    });
     document.addEventListener("keydown", function (e) {
       if (!modal.classList.contains("active")) return;
       if (e.key === "Escape") close();
@@ -536,7 +718,9 @@
   document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll(".pf-slider").forEach(function (slider) {
       var gallery = slider.querySelector(".pf-gallery");
-      var imgs = Array.prototype.slice.call(gallery.querySelectorAll(".product-image"));
+      var imgs = Array.prototype.slice.call(
+        gallery.querySelectorAll(".product-image"),
+      );
       var prev = slider.querySelector(".prev");
       var next = slider.querySelector(".next");
       var size = 3;
@@ -555,8 +739,18 @@
           gallery.classList.add(dir > 0 ? "shift-next" : "shift-prev");
         }
       }
-      prev.addEventListener("click", function () { if (start > 0) { start--; render(-1); } });
-      next.addEventListener("click", function () { if (start < imgs.length - size) { start++; render(1); } });
+      prev.addEventListener("click", function () {
+        if (start > 0) {
+          start--;
+          render(-1);
+        }
+      });
+      next.addEventListener("click", function () {
+        if (start < imgs.length - size) {
+          start++;
+          render(1);
+        }
+      });
       render(0);
     });
   });

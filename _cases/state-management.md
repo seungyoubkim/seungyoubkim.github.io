@@ -22,7 +22,7 @@ project_label: "세 프로젝트에 걸친 사례"
     <div class="desc">사내 표준이던 MobX로 Repository · Model · Store · Hooks 역할 분리</div>
   </div>
   <div class="step">
-    <div class="when">2022 · 습관 형성 앱</div>
+    <div class="when">2022 · 온보딩 앱</div>
     <div class="name">TanStack Query + Context</div>
     <div class="desc">검증된 서버 상태 도구로 전환하고, 남은 상태는 Context로</div>
   </div>
@@ -54,8 +54,8 @@ project_label: "세 프로젝트에 걸친 사례"
 </div>
 
 <div class="case-section">
-  <h4 class="case-h">해결 과정 2. 습관 형성 앱: 서버 상태는 React Query에 맡기다</h4>
-  <p>습관 형성 앱을 시작할 무렵에는 React Query(현 TanStack Query)가 업계에서 널리 쓰이며 충분히 검증된 기술이 되어 있었습니다. ATS에서 직접 짜던 서버 데이터 관리 코드를 대부분 대신해 줄 수 있었습니다.</p>
+  <h4 class="case-h">해결 과정 2. 온보딩 앱: 서버 상태는 React Query에 맡기다</h4>
+  <p>온보딩 앱을 시작할 무렵에는 React Query(현 TanStack Query)가 업계에서 널리 쓰이며 충분히 검증된 기술이 되어 있었습니다. ATS에서 직접 짜던 서버 데이터 관리 코드를 대부분 대신해 줄 수 있었습니다.</p>
 
   <table class="case-table">
     <tr><th>ATS에서 직접 관리하던 것</th><th>React Query가 대신하는 것</th></tr>

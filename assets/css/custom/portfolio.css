@@ -48,7 +48,7 @@
 .pf-skill-k { font-size: 14px; }
 .pf-chips, .pf-stack { display: flex; flex-wrap: wrap; gap: 6px; }
 .pf-chips span { font-size: 14px; color: var(--title); background: var(--bg2); border: 1px solid var(--border); border-radius: 999px; padding: 5px 14px; }
-.pf-stack span { font-size: 12.5px; color: var(--brand); background: rgba(58, 169, 159, 0.1); border-radius: 999px; padding: 3px 10px; }
+.pf-stack span { font-size: 12px; line-height: 1.5; color: var(--title); background: var(--bg2); border: 1px solid var(--border); border-radius: 6px; padding: 1px 8px; }
 
 /* 회사 */
 .pf-company { margin-bottom: 56px; }
@@ -61,9 +61,10 @@
 /* 프로젝트 */
 .pf-proj { display: grid; grid-template-columns: 190px 1fr; gap: 32px; padding: 32px 0; border-bottom: 1px solid var(--border); }
 .pf-proj:last-child { border-bottom: 0; }
-.pf-proj-meta { display: flex; flex-direction: column; gap: 10px; }
+.pf-proj-meta { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
 .pf-period { font-size: 14px; color: var(--title); font-weight: 600; font-variant-numeric: tabular-nums; }
-.pf-role { font-size: 13px; color: var(--brand); font-weight: 600; }
+.pf-role { font-size: 13px; line-height: 1.5; color: var(--brand); font-weight: 600; }
+.pf-proj-meta .pf-stack { margin-top: 10px; gap: 4px; }
 .pf-proj-body h4 { font-size: 19px; line-height: 1.45; color: var(--title); font-weight: 700; margin: 0; border: 0 !important; padding: 0; }
 .pf-proj-desc { font-size: 15px; margin-top: 6px !important; }
 .pf-result { margin-top: 16px; padding: 12px 16px; border-radius: 10px; background: rgba(58, 169, 159, 0.1); color: var(--title); font-size: 15px; line-height: 1.6; }
