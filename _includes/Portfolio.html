@@ -475,42 +475,62 @@
   </section>
 </div>
 
-<div id="image-modal" class="image-modal">
-  <svg
-    class="modal-close"
-    width="24"
-    height="24"
-    viewBox="0 0 24 24"
-    fill="none"
-    xmlns="http://www.w3.org/2000/svg"
-  >
-    <path
-      d="M6 6L18 18M18 6L6 18"
-      stroke="currentColor"
-      stroke-width="1"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-    />
+<div id="image-modal" class="image-modal" role="dialog" aria-modal="true" aria-label="확대 이미지">
+  <svg class="modal-close" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="button" aria-label="닫기">
+    <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
   </svg>
-  <img class="modal-content" id="zoomed-image" />
+  <button type="button" class="modal-nav modal-prev" aria-label="이전 이미지">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <img class="modal-content" id="zoomed-image" alt="" />
+  <button type="button" class="modal-nav modal-next" aria-label="다음 이미지">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="none"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <p class="modal-count" aria-live="polite"></p>
 </div>
 
 <script>
+  // 제품 사진 확대 보기: 같은 프로젝트의 사진끼리 화살표·키보드로 이동
   document.addEventListener("DOMContentLoaded", function () {
-    const modal = document.getElementById("image-modal");
-    const modalImg = document.getElementById("zoomed-image");
-    const closeBtn = document.querySelector(".modal-close");
+    var modal = document.getElementById("image-modal");
+    var modalImg = document.getElementById("zoomed-image");
+    var closeBtn = modal.querySelector(".modal-close");
+    var prevBtn = modal.querySelector(".modal-prev");
+    var nextBtn = modal.querySelector(".modal-next");
+    var counter = modal.querySelector(".modal-count");
+    var group = [];
+    var index = 0;
+
+    function show(i) {
+      index = (i + group.length) % group.length;
+      var img = group[index];
+      modalImg.src = img.src;
+      modalImg.alt = img.alt || "";
+      var many = group.length > 1;
+      prevBtn.hidden = !many;
+      nextBtn.hidden = !many;
+      counter.textContent = many ? index + 1 + " / " + group.length : "";
+    }
+    function open(img) {
+      var box = img.closest(".pf-gallery, .pf-mini-grid, .product-image-box");
+      group = box ? Array.prototype.slice.call(box.querySelectorAll(".product-image")) : [img];
+      show(group.indexOf(img));
+      modal.classList.add("active");
+    }
+    function close() { modal.classList.remove("active"); }
+
     document.querySelectorAll(".product-image").forEach(function (img) {
-      img.addEventListener("click", function () {
-        modalImg.src = this.src;
-        modal.classList.add("active");
-      });
+      img.addEventListener("click", function () { open(img); });
     });
-    closeBtn.addEventListener("click", function () {
-      modal.classList.remove("active");
-    });
-    modal.addEventListener("click", function (e) {
-      if (e.target === modal) modal.classList.remove("active");
+    prevBtn.addEventListener("click", function (e) { e.stopPropagation(); show(index - 1); });
+    nextBtn.addEventListener("click", function (e) { e.stopPropagation(); show(index + 1); });
+    closeBtn.addEventListener("click", close);
+    modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+    document.addEventListener("keydown", function (e) {
+      if (!modal.classList.contains("active")) return;
+      if (e.key === "Escape") close();
+      else if (e.key === "ArrowLeft" && group.length > 1) show(index - 1);
+      else if (e.key === "ArrowRight" && group.length > 1) show(index + 1);
     });
   });
 </script>

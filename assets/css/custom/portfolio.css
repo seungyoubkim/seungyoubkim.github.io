@@ -97,6 +97,16 @@
 /* 사례 박스를 넓어진 폭에 맞춤 */
 .pf details.case { margin-top: 16px; }
 
+/* 확대 보기 이동 버튼 */
+.modal-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 52px; height: 52px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.12); color: #fff; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background .2s; }
+.modal-nav:hover { background: rgba(255,255,255,0.25); }
+.modal-nav:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.modal-nav[hidden] { display: none; }
+.modal-prev { left: 24px; }
+.modal-next { right: 24px; }
+.modal-count { position: absolute; bottom: 20px; left: 0; right: 0; text-align: center; color: rgba(255,255,255,0.8); font-size: 14px; margin: 0; font-variant-numeric: tabular-nums; }
+.image-modal .modal-content { max-width: calc(100% - 160px); max-height: calc(100vh - 120px); }
+
 @media (max-width: 860px) {
   .pf-stats { grid-template-columns: repeat(2, 1fr); }
   .pf-values { grid-template-columns: 1fr; }
@@ -104,6 +114,10 @@
   .pf-proj-meta { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 }
 @media (max-width: 640px) {
+  .modal-prev { left: 8px; }
+  .modal-next { right: 8px; }
+  .modal-nav { width: 40px; height: 40px; }
+  .image-modal .modal-content { max-width: calc(100% - 24px); }
   .pf-hero { grid-template-columns: 1fr; gap: 20px; }
   .pf-photo { width: 140px; height: 170px; }
   .pf-headline { font-size: 26px; }
