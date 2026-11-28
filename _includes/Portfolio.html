@@ -146,22 +146,21 @@
             <strong>마이스터고 정규 교육과정</strong>에 편성, 런칭 후
             <strong>DAU 2,000명</strong> 달성
           </div>
-          <div class="pf-gallery">
-            <img
-              class="product-image"
-              src="/assets/img/portfolio/newrrow-communication-training.jpg"
-              alt="AI 롤플레잉 소통 훈련"
-            />
-            <img
-              class="product-image"
-              src="/assets/img/portfolio/newrrow-todo.jpg"
-              alt="목표·일정 관리"
-            />
-            <img
-              class="product-image"
-              src="/assets/img/portfolio/newrrow-retrospect.jpg"
-              alt="AI 채팅형 회고"
-            />
+          <div class="pf-slider">
+            <div class="pf-gallery" aria-label="웹 3장, 앱 3장 화면">
+              <img class="product-image" src="/assets/img/portfolio/newrrow-communication-training.jpg" alt="웹 AI 롤플레잉 소통 훈련" />
+              <img class="product-image" src="/assets/img/portfolio/newrrow-retrospect.jpg" alt="웹 AI 채팅형 회고" />
+              <img class="product-image" src="/assets/img/portfolio/newrrow-todo.jpg" alt="웹 목표·일정 관리" />
+              <img class="product-image mobile" src="/assets/img/portfolio/newrrow-mobile-home.jpg" alt="앱 홈" />
+              <img class="product-image mobile" src="/assets/img/portfolio/newrrow-mobile-retrospect.jpg" alt="앱 AI 회고" />
+              <img class="product-image mobile" src="/assets/img/portfolio/newrrow-mobile-todo.jpg" alt="앱 업무 계획" />
+            </div>
+            <button type="button" class="pf-car-btn prev" aria-label="이전 화면">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="pf-car-btn next" aria-label="다음 화면">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
           </div>
           <ul class="pf-list">
             <li>
@@ -333,82 +332,79 @@
       <p class="pf-company-desc">
         소비자 데이터 수집 및 분석을 위한 웹 서비스 전반의 FE 개발
       </p>
-      <div class="pf-mini-grid">
-        <div class="pf-mini">
-          <img
-            class="product-image"
-            src="/assets/img/portfolio/opensurvey-analytics-1.jpg"
-            alt="설문 결과 분석 서비스"
-          />
-          <p class="pf-period">2019.01 – 2020.03</p>
-          <h4>설문 결과 분석·시각화 서비스 신규 개발</h4>
-          <ul class="pf-list sm">
-            <li>
-              <strong>react-dnd</strong> 기반 교차 분석 모듈과
-              <strong>대용량 데이터 시각화</strong> 컴포넌트 개발
-            </li>
-            <li>
-              프론트엔드 빌드 결과물을 Spring Boot에 통합해 서빙하는 구조 구성
-            </li>
-          </ul>
-        </div>
-        <div class="pf-mini">
-          <img
-            class="product-image"
-            src="/assets/img/portfolio/opensurvey-diy.jpg"
-            alt="설문 제작 서비스"
-          />
-          <p class="pf-period">
-            2018.02 – 2019.01&nbsp;&nbsp;|&nbsp;&nbsp;FE 개발 주도
-          </p>
-          <h4>개인 고객용 설문 제작·관리 서비스 신규 개발</h4>
-          <ul class="pf-list sm">
-            <li>
-              react-intl로 <strong>다국어 처리</strong> 체계 구축, 반응형 UI
-              구현
-            </li>
-            <li>
-              프레임워크에 의존하지 않는
-              <strong>공통 GNB를 순수 JavaScript</strong>로 만들어 여러
-              서비스에서 재사용
-            </li>
-          </ul>
-        </div>
-        <div class="pf-mini">
-          <img
-            class="product-image"
-            src="/assets/img/portfolio/opensurvey-beluga-1.png"
-            alt="사내 백오피스"
-          />
-          <p class="pf-period">2018.01 – 2018.07</p>
-          <h4>사내 백오피스 React SPA 개편</h4>
-          <ul class="pf-list sm">
-            <li>
-              <strong>사내 첫 React SPA</strong> 아키텍처 설계, 이후 사내 React
-              프로젝트의 기반으로 사용
-            </li>
-          </ul>
-        </div>
-        <div class="pf-mini">
-          <img
-            class="product-image"
-            src="/assets/img/portfolio/opensurvey-landing-1.png"
-            alt="서비스 소개 랜딩 페이지"
-          />
-          <p class="pf-period">2017.11 – 2018.01</p>
-          <h4>서비스·기업 소개 랜딩 페이지 신규 개발</h4>
-          <ul class="pf-list sm">
-            <li>
-              첫 단독 신규 구축. <strong>IE8까지 크로스 브라우징</strong>,
-              반응형, GA·Facebook Pixel 연동
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div class="pf-stack pf-stack-row">
-        <span>React</span><span>MobX</span><span>Less</span><span>Webpack</span
-        ><span>AG Grid</span><span>jQuery</span>
-      </div>
+        <article class="pf-proj">
+          <div class="pf-proj-meta">
+            <p class="pf-period">2019.01 – 2020.03</p>
+            <div class="pf-stack"><span>React</span><span>Less</span><span>MobX</span><span>Webpack</span></div>
+          </div>
+          <div class="pf-proj-body">
+            <h4>설문 결과 분석·시각화 서비스 신규 개발</h4>
+            <p class="pf-proj-desc">설문 응답 결과를 시각화하고 분석을 제공하는 서비스</p>
+            <div class="pf-gallery">
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-analytics-1.jpg" alt="설문 결과 분석 서비스" />
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-analytics-2.jpg" alt="설문 결과 분석 서비스 2" />
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-analytics-3.jpg" alt="설문 결과 분석 서비스 3" />
+            </div>
+            <ul class="pf-list">
+            <li><strong>react-dnd</strong> 기반 교차 분석 모듈과 <strong>대용량 데이터 시각화</strong> 컴포넌트 개발</li>
+            <li>프론트엔드 빌드 결과물을 Spring Boot에 통합해 서빙하는 구조 구성</li>
+            </ul>
+          </div>
+        </article>
+        <article class="pf-proj">
+          <div class="pf-proj-meta">
+            <p class="pf-period">2018.02 – 2019.01</p>
+          <p class="pf-role">FE 개발 주도</p>
+            <div class="pf-stack"><span>React</span><span>Less</span><span>MobX</span><span>Webpack</span></div>
+          </div>
+          <div class="pf-proj-body">
+            <h4>개인 고객용 설문 제작·관리 서비스 신규 개발</h4>
+            <p class="pf-proj-desc">개인 고객이 직접 설문을 만들고 관리하는 서비스</p>
+            <div class="pf-gallery">
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-diy.jpg" alt="설문 제작 서비스" />
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-editor.png" alt="설문 편집 화면" />
+            </div>
+            <ul class="pf-list">
+            <li>react-intl로 <strong>다국어 처리</strong> 체계 구축, 반응형 UI 구현</li>
+            <li>프레임워크에 의존하지 않는 <strong>공통 GNB를 순수 JavaScript</strong>로 만들어 여러 서비스에서 재사용</li>
+            </ul>
+          </div>
+        </article>
+        <article class="pf-proj">
+          <div class="pf-proj-meta">
+            <p class="pf-period">2018.01 – 2018.07</p>
+            <div class="pf-stack"><span>React</span><span>Less</span><span>MobX</span><span>Webpack</span></div>
+          </div>
+          <div class="pf-proj-body">
+            <h4>사내 백오피스 React SPA 개편</h4>
+            <p class="pf-proj-desc">사내 운영팀의 대규모 설문 데이터 생성과 관리를 지원하는 백오피스</p>
+            <div class="pf-gallery">
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-beluga-1.png" alt="사내 백오피스" />
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-beluga-2.jpg" alt="사내 백오피스 2" />
+            </div>
+            <ul class="pf-list">
+            <li><strong>사내 첫 React SPA</strong> 아키텍처 설계, 이후 사내 React 프로젝트의 기반으로 사용</li>
+            </ul>
+          </div>
+        </article>
+        <article class="pf-proj">
+          <div class="pf-proj-meta">
+            <p class="pf-period">2017.11 – 2018.01</p>
+            <div class="pf-stack"><span>HTML5</span><span>CSS3</span><span>jQuery</span></div>
+          </div>
+          <div class="pf-proj-body">
+            <h4>서비스·기업 소개 랜딩 페이지 신규 개발</h4>
+            <p class="pf-proj-desc">서비스와 기업을 소개하는 랜딩 페이지</p>
+            <div class="pf-gallery">
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-landing-1.png" alt="서비스 소개 랜딩 페이지" />
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-landing-2.png" alt="서비스 소개 랜딩 페이지 2" />
+              <img class="product-image" src="/assets/img/portfolio/opensurvey-landing-3.png" alt="서비스 소개 랜딩 페이지 3" />
+            </div>
+            <ul class="pf-list">
+            <li>첫 단독 신규 구축. <strong>IE8까지 크로스 브라우징</strong>, 반응형, GA·Facebook Pixel 연동</li>
+            </ul>
+          </div>
+        </article>
     </div>
 
     <!-- 트래포트 -->
@@ -512,7 +508,7 @@
       counter.textContent = many ? index + 1 + " / " + group.length : "";
     }
     function open(img) {
-      var box = img.closest(".pf-gallery, .pf-mini-grid, .product-image-box");
+      var box = img.closest(".pf-proj-body, .product-image-box");
       group = box ? Array.prototype.slice.call(box.querySelectorAll(".product-image")) : [img];
       show(group.indexOf(img));
       modal.classList.add("active");
@@ -531,6 +527,37 @@
       if (e.key === "Escape") close();
       else if (e.key === "ArrowLeft" && group.length > 1) show(index - 1);
       else if (e.key === "ArrowRight" && group.length > 1) show(index + 1);
+    });
+  });
+</script>
+
+<script>
+  // 프로젝트 사진 슬라이더: 다른 프로젝트와 같은 3칸 배치를 유지한 채 한 칸씩 이동
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll(".pf-slider").forEach(function (slider) {
+      var gallery = slider.querySelector(".pf-gallery");
+      var imgs = Array.prototype.slice.call(gallery.querySelectorAll(".product-image"));
+      var prev = slider.querySelector(".prev");
+      var next = slider.querySelector(".next");
+      var size = 3;
+      var start = 0;
+      function render(dir) {
+        imgs.forEach(function (img, i) {
+          var on = i >= start && i < start + size;
+          img.classList.toggle("is-off", !on);
+          img.style.order = on ? i - start : "";
+        });
+        prev.disabled = start === 0;
+        next.disabled = start >= imgs.length - size;
+        if (dir) {
+          gallery.classList.remove("shift-next", "shift-prev");
+          void gallery.offsetWidth;
+          gallery.classList.add(dir > 0 ? "shift-next" : "shift-prev");
+        }
+      }
+      prev.addEventListener("click", function () { if (start > 0) { start--; render(-1); } });
+      next.addEventListener("click", function () { if (start < imgs.length - size) { start++; render(1); } });
+      render(0);
     });
   });
 </script>

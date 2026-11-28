@@ -49,7 +49,6 @@
 .pf-chips, .pf-stack { display: flex; flex-wrap: wrap; gap: 6px; }
 .pf-chips span { font-size: 14px; color: var(--title); background: var(--bg2); border: 1px solid var(--border); border-radius: 999px; padding: 5px 14px; }
 .pf-stack span { font-size: 12.5px; color: var(--brand); background: rgba(58, 169, 159, 0.1); border-radius: 999px; padding: 3px 10px; }
-.pf-stack-row { margin-top: 20px; }
 
 /* 회사 */
 .pf-company { margin-bottom: 56px; }
@@ -80,13 +79,23 @@
 .pf-gallery .product-image { aspect-ratio: 16 / 10; height: 100%; }
 .pf-gallery.phones { grid-template-columns: repeat(auto-fill, minmax(120px, 150px)); }
 .pf-gallery.phones .product-image.mobile { aspect-ratio: 9 / 19; object-fit: cover; padding: 0; background: var(--bg2); border-radius: 14px; }
+.pf-proj-body { min-width: 0; }
+.pf-slider { position: relative; }
+.pf-gallery .is-off { display: none; }
+.pf-slider .product-image.mobile { object-fit: contain; padding: 8px; background: var(--bg2); }
+@keyframes pf-shift-next { from { opacity: 0.4; transform: translateX(16px); } }
+@keyframes pf-shift-prev { from { opacity: 0.4; transform: translateX(-16px); } }
+.pf-gallery.shift-next .product-image { animation: pf-shift-next .35s ease-out; }
+.pf-gallery.shift-prev .product-image { animation: pf-shift-prev .35s ease-out; }
+.pf-car-btn { position: absolute; top: calc(50% + 9px); z-index: 2; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg); color: var(--title); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.12); opacity: 0; transition: opacity .2s; }
+.pf-car-btn.prev { left: -14px; }
+.pf-car-btn.next { right: -14px; }
+.pf-slider:hover .pf-car-btn, .pf-slider:focus-within .pf-car-btn { opacity: 1; }
+.pf-car-btn:disabled { opacity: 0 !important; pointer-events: none; }
+.pf-car-btn:focus-visible { opacity: 1; outline: 2px solid var(--brand); outline-offset: 2px; }
+@media (hover: none) { .pf-car-btn { opacity: 1; } }
+.pf-gallery-cap { font-size: 13px; color: var(--text); margin: 16px 0 -8px !important; }
 .pf .product-image:hover { transform: none; opacity: 0.85; }
-
-/* 이전 회사 카드 */
-.pf-mini-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px 28px; margin-top: 28px; }
-.pf-mini h4 { font-size: 17px; line-height: 1.45; color: var(--title); font-weight: 700; margin: 6px 0 0; border: 0 !important; padding: 0; }
-.pf-mini .product-image { margin-bottom: 14px; aspect-ratio: 2 / 1; object-position: top; }
-.pf-mini .pf-list { margin-top: 10px; }
 
 /* 학력·자격 */
 .pf-two { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
@@ -114,6 +123,8 @@
   .pf-proj-meta { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 }
 @media (max-width: 640px) {
+  .pf-slider .pf-gallery { grid-template-columns: 2fr 1fr 1fr; }
+  .pf-slider .pf-gallery .product-image:first-child { grid-column: auto; }
   .modal-prev { left: 8px; }
   .modal-next { right: 8px; }
   .modal-nav { width: 40px; height: 40px; }
@@ -126,10 +137,12 @@
   .pf-gallery .product-image:first-child { grid-column: 1 / -1; }
   .pf-gallery.phones { grid-template-columns: repeat(3, 1fr); }
   .pf-gallery.phones .product-image:first-child { grid-column: auto; }
-  .pf-mini-grid, .pf-two { grid-template-columns: 1fr; }
+  .pf-two { grid-template-columns: 1fr; }
   .pf-skill { grid-template-columns: 1fr; gap: 8px; }
   .pf-plain li { flex-direction: column; gap: 2px; }
 }
 @media print {
   .pf-case:hover { transform: none; }
 }
+
+@media (prefers-reduced-motion: reduce) { .pf-gallery.shift-next .product-image, .pf-gallery.shift-prev .product-image { animation: none; } }
