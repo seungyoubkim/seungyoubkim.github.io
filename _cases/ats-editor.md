@@ -3,6 +3,10 @@ title: "ATS 리치 텍스트 에디터: 작성한 그대로 다른 제품에서�
 summary: "채용담당자가 ATS에서 작성한 포지션 기술서가 사내 타 팀의 채용 플랫폼 잡다에서, 모바일까지 작성한 모습 그대로 보여야 했습니다. 저장 형식부터 다시 따져 JSON 기반 에디터를 Slate로 만들고, 다른 제품에서 설치해 쓸 수 있는 별도 패키지로 분리했습니다."
 project: ats
 order: 1
+rank: 4
+short: "리치 텍스트 에디터 패키지"
+highlight: "두 제품이 쓰는 하나의 에디터"
+project_label: "기업용 채용 관리 솔루션"
 ---
 
 <div class="case-section">

@@ -8,6 +8,10 @@ title: "사례 제목"
 summary: "접혀 있을 때 보이는 요약 2~3문장"
 project: opensurvey-diy   # 펼쳐질 프로젝트: tpi, newrrow, old-newrrow, ats, open-analytics, opensurvey-diy, beluga, opensurvey-landing, travelhow
 order: 1                   # 같은 프로젝트 안에서의 순서
+rank: 6                    # 상단 "주요 사례" 카드 순서 (빼면 카드에 안 나옴)
+short: "카드에 쓸 짧은 제목"
+highlight: "카드에 크게 보일 한 줄 (예: 응답 지연 7초 → 2초)"
+project_label: "카드에 쓸 프로젝트 이름"
 ---
 
 <div class="case-section" markdown="1">

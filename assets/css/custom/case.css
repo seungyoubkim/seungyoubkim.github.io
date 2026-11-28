@@ -1,5 +1,6 @@
 /* 포트폴리오 상세 사례 페이지 (about.css 위에 얹어서 사용) */
 @import url("/assets/css/custom/about.css");
+@import url("/assets/css/custom/portfolio.css");
 
 .case-back {
   display: inline-block;

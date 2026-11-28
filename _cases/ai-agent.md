@@ -3,6 +3,10 @@ title: "AI 회고와 제품 에이전트: 기다리는 대화에서 흐르는 �
 summary: "AI와 대화하며 하루를 돌아보는 회고와, 대화만으로 제품 기능을 쓰는 에이전트를 만들었습니다. 응답 전체를 기다렸다 그리던 방식을 HTTP 스트리밍으로 바꾸고, 응답 타입에 따라 마크다운, 진행 상태, 추천 질문, 기능 컴포넌트를 나눠 그리는 구조를 설계했습니다."
 project: newrrow
 order: 2
+rank: 2
+short: "AI 회고와 제품 에이전트"
+highlight: "HTTP 스트리밍과 타입별 렌더링"
+project_label: "LLM 기반 역량 교육 플랫폼"
 ---
 
 <div class="case-section">

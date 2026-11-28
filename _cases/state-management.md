@@ -3,6 +3,10 @@ title: "상태 관리 구조의 변화: MobX에서 TanStack Query, Zustand까지
 summary: "세 번의 신규 프로젝트에서 상태 관리 구조를 매번 다시 설계했습니다. 그때마다 팀의 상황과 기술의 성숙도, 서비스 규모를 따져 구조를 정했고, 앞 프로젝트에서 드러난 한계를 다음 설계에 반영했습니다."
 project: newrrow
 order: 3
+rank: 5
+short: "상태 관리 구조의 변화"
+highlight: "세 번의 상태 관리 재설계"
+project_label: "세 프로젝트에 걸친 사례"
 ---
 
 <div class="case-section">
