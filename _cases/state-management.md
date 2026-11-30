@@ -1,6 +1,6 @@
 ---
-title: "상태 관리 구조의 변화: MobX에서 TanStack Query, Zustand까지"
-summary: "세 번의 신규 프로젝트에서 상태 관리 구조를 매번 다시 설계했습니다. 그때마다 팀의 상황과 기술의 성숙도, 서비스 규모를 따져 구조를 정했고, 앞 프로젝트에서 드러난 한계를 다음 설계에 반영했습니다."
+title: "상황에 맞춘 상태 관리 설계: MobX에서 TanStack Query, Zustand까지"
+summary: "세 번의 신규 프로젝트에서 팀 상황, 기술 생태계, 서비스 구조에 맞춰 상태 관리 구조를 다시 설계했습니다. MobX 계층 구조에서 서버 상태를 TanStack Query로 분리했고, 이후 드러난 Context 리렌더링 문제는 Zustand 셀렉터 구독으로 해결하며 앞선 구조의 한계를 다음 설계에 반영했습니다."
 project: newrrow
 order: 3
 rank: 5
@@ -11,32 +11,31 @@ project_label: "세 프로젝트에 걸친 사례"
 
 <div class="case-section">
   <h4 class="case-h">문제 정의</h4>
-  <p>상태 관리 구조는 프로젝트 초기에 한 번 정하면 거의 모든 화면 코드에 퍼지기 때문에, 나중에 바꾸기가 가장 어려운 결정 중 하나입니다. 그런데 세 프로젝트는 <strong>팀이 익숙한 기술, 업계에서 검증된 기술, 서비스의 규모</strong>가 모두 달랐습니다.</p>
-  <p>그래서 정답 하나를 정해 두고 반복하기보다, 프로젝트마다 그 시점의 조건에서 가장 나은 구조를 고르고, 운영하면서 드러난 한계를 다음 설계에 반영하는 것을 목표로 삼았습니다.</p>
+  <p>상태 관리 구조는 처음 잡아 두면 나중에 고치기 까다로운 부분 중 하나입니다. 그런데 세 프로젝트는 <strong>팀의 기술 숙련도와 일정, 당시의 기술 생태계, 상태가 쓰이는 구조</strong>가 모두 달랐습니다. 그래서 프로젝트마다 그 시점의 조건에 맞는 구조를 고르고, 운영하며 드러난 한계를 다음 설계에 반영했습니다.</p>
 </div>
 
 <div class="case-flow">
   <div class="step">
     <div class="when">2021 · ATS</div>
     <div class="name">MobX 계층 구조</div>
-    <div class="desc">사내 표준이던 MobX로 Repository · Model · Store · Hooks 역할 분리</div>
+    <div class="desc">팀 숙련도와 일정을 고려해 사내 주력 MobX를 택하고, 계층별 역할 분리</div>
   </div>
   <div class="step">
     <div class="when">2022 · 온보딩 앱</div>
     <div class="name">TanStack Query + Context</div>
-    <div class="desc">검증된 서버 상태 도구로 전환하고, 남은 상태는 Context로</div>
+    <div class="desc">서버 상태를 분리하고, 줄어든 클라이언트 상태는 Context로</div>
   </div>
   <div class="step">
     <div class="when">2023 · 역량 교육 플랫폼</div>
     <div class="name">TanStack Query + Zustand</div>
-    <div class="desc">규모가 커지며 생긴 Context의 리렌더링 문제를 Zustand로 해결</div>
+    <div class="desc">Context 리렌더링 문제를 셀렉터 구독으로 해결</div>
   </div>
 </div>
 
 <div class="case-section">
-  <h4 class="case-h">해결 과정 1. ATS: 팀이 익숙한 MobX로, 역할을 나눠서</h4>
-  <p>당시 사내에서는 <strong>MobX를 주력 상태 관리 기술</strong>로 쓰고 있었고, React Query는 아직 널리 알려지고 검증되기 전이었습니다. 새 기술을 도입하는 위험보다 구성원 모두가 익숙한 MobX로 빠르고 안정적으로 만드는 쪽이 낫다고 판단했습니다.</p>
-  <p>대신 채용 관리 솔루션은 포지션, 지원자, 전형, 평가처럼 다루는 데이터가 많고 화면 간 관계도 복잡했기 때문에, 로직이 컴포넌트에 흩어지지 않도록 데이터 계층을 역할별로 나눴습니다.</p>
+  <h4 class="case-h">해결 과정 1. ATS: 팀 상황에 맞춘 MobX, 대신 역할은 엄격하게</h4>
+  <p>당시는 React Query, SWR 같은 서버 상태 관리 라이브러리가 개발 커뮤니티에서 막 주목받기 시작하던 시기였습니다. 저는 서버 상태를 별도로 관리하는 구조를 도입하고 싶었고, ATS가 Next.js 기반이었기 때문에 Next.js를 만든 Vercel의 <strong>SWR 도입을 먼저 제안</strong>했습니다. 하지만 동료들이 MobX에 익숙했고, 빠르게 개발해야 하는 일정이었으며, 이후 인원 충원까지 고려하면 사내 주력 기술로 구현하는 편이 팀 전체 생산성에 유리하다고 판단해 <strong>MobX 패턴으로 구현하기로 결정</strong>했습니다.</p>
+  <p>MobX는 자유도가 높아, 역할을 명확히 나누지 않으면 개발자마다 구현 방식이 달라지고 코드 복잡도가 빠르게 높아질 수 있습니다. 그래서 유지보수성을 위해 <strong>데이터 계층별 역할을 명확히 나누는 구조</strong>로 구현했습니다.</p>
 
   <div class="case-diagram">
     <div class="cap">데이터 흐름</div>
@@ -49,50 +48,64 @@ project_label: "세 프로젝트에 걸친 사례"
     </div>
   </div>
 
-  <p>대부분의 로직이 Store에 몰릴 수 있다는 점을 고려해, 화면 단위 로직은 커스텀 훅으로 분리했습니다. Store는 도메인 상태에 집중하고, 훅이 화면별 ViewModel에 가까운 역할을 하도록 했습니다.</p>
-  <p><strong>남은 한계:</strong> 서버 데이터의 로딩·에러 상태, 캐시, 다시 불러오기 같은 코드를 Store마다 직접 짜야 했고, 비슷한 코드가 반복됐습니다. 여러 화면이 같은 데이터를 쓸 때 언제 다시 불러올지도 직접 관리해야 했습니다.</p>
+  <p>로직이 Store에 몰리지 않도록 화면 단위 로직은 커스텀 훅으로 분리했습니다. Store는 도메인 상태에 집중하고, 훅은 화면별 ViewModel에 가까운 역할을 맡아 각 계층에 무엇을 둘지 기준이 분명해졌습니다.</p>
 </div>
 
 <div class="case-section">
-  <h4 class="case-h">해결 과정 2. 온보딩 앱: 서버 상태는 React Query에 맡기다</h4>
-  <p>온보딩 앱을 시작할 무렵에는 React Query(현 TanStack Query)가 업계에서 널리 쓰이며 충분히 검증된 기술이 되어 있었습니다. ATS에서 직접 짜던 서버 데이터 관리 코드를 대부분 대신해 줄 수 있었습니다.</p>
+  <h4 class="case-h">해결 과정 2. 온보딩 앱: 서버 상태를 TanStack Query로 분리</h4>
+  <p>ATS 구조에서는 서버 데이터도 Store에 담아 관리했기 때문에, <strong>로딩·에러 상태, 캐시, 다시 불러올 시점 같은 서버 동기화 로직을 Store마다 직접 구현</strong>해야 했고 비슷한 코드가 반복됐습니다. 온보딩 앱을 시작할 무렵에는 React Query(현 TanStack Query)가 널리 쓰이며 레퍼런스도 충분히 쌓여 있어, 이 문제를 개선할 수 있는 방법이라고 판단해 도입했습니다.</p>
 
   <table class="case-table">
-    <tr><th>ATS에서 직접 관리하던 것</th><th>React Query가 대신하는 것</th></tr>
-    <tr><td>같은 데이터를 쓰는 화면마다 API 호출</td><td>같은 키의 요청은 한 번만 보내고, 여러 컴포넌트가 결과를 공유</td></tr>
-    <tr><td>Store마다 직접 만든 캐시</td><td>키 단위 캐시. 다시 진입하면 캐시를 먼저 보여주고 뒤에서 최신화</td></tr>
-    <tr><td>수정 후 관련 데이터를 수동으로 다시 불러오기</td><td>invalidate 한 줄로 관련 데이터를 자동 갱신</td></tr>
-    <tr><td>화면 복귀·재연결 시 갱신 로직</td><td>포커스 복귀, 네트워크 재연결 시 자동 refetch</td></tr>
-    <tr><td>로딩·에러 상태, 재시도 코드</td><td>상태 값과 재시도, 페이지네이션·무한 스크롤 기본 제공</td></tr>
+    <tr><th>ATS(MobX Store)에서 직접 구현하던 것</th><th>TanStack Query가 대신하는 것</th></tr>
+    <tr><td>같은 데이터를 쓰는 화면마다 API 호출</td><td>같은 쿼리 키로 동시에 들어온 요청은 하나로 합치고, staleTime 동안은 캐시를 재사용해 여러 컴포넌트가 결과를 공유</td></tr>
+    <tr><td>Store마다 직접 만든 캐시</td><td>쿼리 키 단위 캐시. 다시 진입하면 캐시를 먼저 보여주고 백그라운드에서 최신화</td></tr>
+    <tr><td>수정 후 관련 데이터를 수동으로 다시 불러오기</td><td>mutation 이후 관련 쿼리를 invalidate해 자동 갱신</td></tr>
+    <tr><td>로딩·에러 상태, 재시도 코드</td><td>로딩·에러 상태 값과 자동 재시도 기본 제공, 무한 스크롤(useInfiniteQuery) 지원</td></tr>
   </table>
 
-  <p>이런 장점 때문에 <strong>서버 상태는 React Query, 클라이언트 상태는 따로</strong> 관리하는 구조로 바꿔 설계했습니다. 서버 상태를 넘기고 나니 클라이언트 전역 상태는 크게 줄었고, 이유 없이 외부 라이브러리를 늘리지 않는다는 기준에 따라 남은 전역 상태는 <strong>Context API</strong>로 관리했습니다.</p>
+  <p>서버 상태를 분리하고 나니 클라이언트 전역 상태는 크게 줄었습니다. 남은 상태만을 위해 외부 라이브러리를 늘릴 이유는 없다고 판단해, 클라이언트 전역 상태는 <strong>Context API</strong>로 관리했습니다.</p>
 </div>
 
 <div class="case-section">
-  <h4 class="case-h">해결 과정 3. 역량 교육 플랫폼: 규모가 키운 Context의 한계</h4>
-  <p>같은 원칙으로 역량 교육 플랫폼을 시작했지만, 화면과 기능이 늘어나면서 문제가 드러났습니다. Context 값 하나만 바뀌어도 그 Context를 구독하는 컴포넌트가 모두 다시 렌더링됐습니다. React.memo는 props 변화만 막기 때문에 Context 변경으로 생기는 렌더링은 막을 수 없었습니다.</p>
+  <h4 class="case-h">해결 과정 3. 역량 교육 플랫폼: Context 리렌더링 문제와 Zustand 도입</h4>
+  <p>같은 구조로 역량 교육 플랫폼을 시작했지만, Context로 관리하던 클라이언트 상태를 특정 도메인 안에서 여러 계층의 컴포넌트가 함께 쓰게 되면서 문제가 드러났습니다. <strong>Context 값 하나만 바뀌어도 그 Context를 구독하는 컴포넌트가 모두 다시 렌더링</strong>됐습니다.</p>
+  <p>처음에는 React.memo로 제어할 수 있다고 생각했지만, memo는 부모가 다시 렌더링될 때 props가 같으면 렌더링을 건너뛰는 기능이라, <code>useContext</code>로 구독한 컴포넌트가 Context 변경으로 다시 렌더링되는 것은 막을 수 없었습니다. Context를 사용 단위로 더 잘게 나눠 엄격하게 관리하면 렌더링 문제는 막을 수 있지만, Provider와 경계 관리 부담이 늘고 개발자 경험이 떨어져 결국 개발 리소스 증가로 이어진다고 판단했습니다.</p>
 
   <table class="case-table">
     <tr><th>검토한 방법</th><th>장점</th><th>한계</th></tr>
-    <tr><td>Context를 역할별로 잘게 분할</td><td>외부 의존성 없음</td><td>Provider가 계속 늘고, 쓰는 곳이 바뀔 때마다 경계를 다시 나눠야 함</td></tr>
-    <tr><td>상위에서 읽어 memo된 하위에 props로 전달</td><td>기존 구조 유지</td><td>감싸는 코드가 컴포넌트마다 늘어 관리 부담 증가</td></tr>
-    <tr class="pick"><td>Zustand 셀렉터 구독</td><td>쓰는 값이 바뀔 때만 렌더링, Provider 불필요, 가벼움</td><td>의존성 하나 추가</td></tr>
+    <tr><td>Context + React.memo</td><td>기존 구조 유지</td><td>구독 컴포넌트 자체의 리렌더링은 막을 수 없고, 값을 골라 memo된 하위로 넘기는 래퍼가 컴포넌트마다 늘어남</td></tr>
+    <tr><td>Context를 사용 단위로 분할</td><td>외부 의존성 없음</td><td>Provider가 계속 늘고, 쓰는 곳이 바뀔 때마다 경계를 다시 나눠야 함</td></tr>
+    <tr class="pick"><td>Zustand 셀렉터 구독</td><td>쓰는 값이 바뀔 때만 렌더링, Provider 불필요</td><td>의존성 하나 추가</td></tr>
   </table>
 
-  <p>관리 부담이 가장 작은 <strong>Zustand</strong>로 도메인별 전역 상태를 옮겼습니다. 인증처럼 꼭 필요한 값만 Context에 남기고, 서버 상태는 TanStack Query, 도메인 전역 상태는 Zustand, 화면 안에서만 쓰는 상태는 컴포넌트 상태로 역할을 나눴습니다.</p>
+  <p>그래서 관리 부담이 적으면서 필요한 부분만 렌더링을 최적화할 수 있는 <strong>Zustand</strong>를 검토했고, 충분히 대중적이고 검증된 라이브러리라 도입에 적합하다고 판단했습니다.</p>
+  <ul class="simple-list">
+    <li><strong>셀렉터 단위 구독:</strong> Zustand는 스토어를 React 트리 밖에 두고 <code>useSyncExternalStore</code>로 구독합니다. 컴포넌트는 셀렉터로 고른 값이 바뀔 때만 다시 렌더링되므로, Context처럼 같은 상태를 쓰는 컴포넌트 전체가 렌더링되지 않습니다.</li>
+    <li><strong>Provider 없는 구조:</strong> 스토어가 모듈 단위로 존재해 Provider 중첩이나 경계 설계가 필요 없고, <code>getState()</code>로 이벤트 핸들러나 유틸 함수처럼 컴포넌트 밖에서도 상태를 읽고 바꿀 수 있습니다.</li>
+    <li><strong>낮은 도입 비용:</strong> API가 작고 보일러플레이트가 적어, 도메인별 스토어로 나눠 옮기는 작업과 팀의 학습 부담이 크지 않았습니다.</li>
+  </ul>
+
+  <div class="case-diagram">
+    <div class="cap">최종 역할 분담</div>
+    <div class="row">
+      <div class="box"><b>TanStack Query</b><span>서버 상태</span></div>
+      <div class="box"><b>Zustand</b><span>도메인별 클라이언트 전역 상태</span></div>
+      <div class="box"><b>Context</b><span>인증처럼 앱 전체에 필요한 값</span></div>
+      <div class="box"><b>컴포넌트 상태</b><span>화면 안에서만 쓰는 상태</span></div>
+    </div>
+  </div>
 </div>
 
 <div class="case-section">
   <h4 class="case-h">성과</h4>
   <ul class="simple-list">
-    <li><strong>서버 데이터 관리 코드 제거:</strong> Store마다 반복되던 로딩·캐시·다시 불러오기 코드를 React Query로 대체해, 화면 코드는 데이터를 어떻게 보여줄지에만 집중하게 됐습니다.</li>
-    <li><strong>중복 요청 감소:</strong> 여러 화면이 같은 데이터를 써도 요청은 한 번만 나가고, 수정 후에는 관련 데이터가 자동으로 최신화돼 화면 간 데이터 불일치가 줄었습니다.</li>
+    <li><strong>서버 동기화 코드 제거:</strong> Store마다 반복되던 로딩·캐시·재요청 코드를 TanStack Query로 대체해, 화면 코드는 데이터를 어떻게 보여줄지에 집중하게 됐습니다.</li>
+    <li><strong>중복 요청과 데이터 불일치 감소:</strong> 여러 화면이 같은 데이터를 쓸 때 요청과 캐시를 쿼리 키 단위로 공유하고, 수정 후에는 관련 쿼리가 자동으로 갱신됐습니다.</li>
     <li><strong>불필요한 리렌더링 해소:</strong> Zustand 셀렉터 구독으로 바꾼 뒤, 상태를 실제로 쓰는 컴포넌트만 다시 렌더링되도록 바뀌었습니다.</li>
-    <li><strong>역할이 분명한 구조:</strong> 상태의 종류마다 둘 곳이 정해져 있어, 새 기능을 만들 때 상태를 어디에 둘지 고민하는 시간이 줄고 코드 리뷰 기준도 명확해졌습니다.</li>
+    <li><strong>상태 종류별로 둘 곳이 정해진 구조:</strong> 새 기능을 만들 때 상태를 어디에 둘지 고민하는 시간이 줄고, 코드 리뷰 기준도 명확해졌습니다.</li>
   </ul>
 </div>
 
 <div class="case-note">
-  <p>라이브러리를 줄이려던 판단 자체는 틀리지 않았지만, 규모가 커졌을 때의 비용까지 처음부터 따져봤어야 했습니다. 지금은 구조를 정할 때 지금 필요한 것뿐 아니라, 화면과 상태가 두세 배로 늘었을 때를 함께 검토합니다.</p>
+  <p>현업에서 언제나 통하는 정답, 이른바 은탄환은 없다고 생각합니다. 그 시점의 팀 상황과 프로젝트 조건에서 가장 적합한 방안을 고르고, 운영하며 드러난 문제에는 빠르게 대응하면서 더 나은 방향을 계속 찾아가는 노력이 중요하다는 것을 세 번의 설계를 거치며 체감했습니다.</p>
 </div>
