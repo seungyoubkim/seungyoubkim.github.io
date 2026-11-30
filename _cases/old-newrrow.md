@@ -1,6 +1,8 @@
 ---
 title: "앱 개발자 없는 조직의 첫 앱: React Native를 선택한 이유와 효과"
 summary: "사내에 앱 개발자가 없는 상황에서 웹 프론트엔드 개발자 2명이 회사의 첫 앱을 iOS·Android로 동시에 만들어야 했습니다. Flutter, Ionic, React Native를 비교해 React Native를 선택했고, React 역량 재사용, 네이티브 UI, CodePush 배포의 이점을 살려 사내 신규 입사자 온보딩 프로그램에 도입했습니다."
+hook: "웹 프론트엔드 개발자 2명이 회사의 첫 iOS·Android 앱을 만들기까지"
+tags: ["React Native", "CodePush", "기술 선정"]
 project: old-newrrow
 order: 1
 rank: 3

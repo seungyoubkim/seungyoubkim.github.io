@@ -204,3 +204,91 @@
 .pf details.case .case-body > .case-flow,
 .pf details.case .case-body > .case-diagram,
 .pf details.case .case-body > .case-table { margin-top: 24px; }
+
+/* =========================================
+   접힌 사례 카드: 훑어보기 좋게
+   ========================================= */
+.pf details.case {
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.pf details.case:not([open]):hover {
+  border-top-color: var(--brand);
+  border-right-color: var(--brand);
+  border-bottom-color: var(--brand);
+}
+.pf details.case > summary {
+  align-items: center;
+  gap: 24px;
+  padding: 20px 0;
+}
+.pf details.case .case-kicker {
+  display: block;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+.pf details.case .case-title {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+.pf details.case .case-hook {
+  display: block;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text);
+}
+.pf details.case .case-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+.pf details.case .case-tags span {
+  font-size: 12.5px;
+  line-height: 1.4;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+.pf details.case .case-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 0;
+  padding: 8px 14px 8px 16px;
+  border: 1px solid var(--brand);
+  border-radius: 999px;
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: var(--weight-bold);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.pf details.case .case-toggle::after { content: "사례 읽기"; order: 1; }
+.pf details.case .case-toggle::before {
+  content: "";
+  order: 2;
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.2s ease;
+}
+.pf details.case[open] .case-toggle::after { content: "접기"; }
+.pf details.case[open] .case-toggle::before { transform: translateY(2px) rotate(-135deg); }
+.pf details.case > summary:hover .case-toggle {
+  background: var(--brand);
+  color: var(--bg);
+}
+.pf details.case > summary:hover .case-title { color: var(--title); }
+@media (prefers-reduced-motion: reduce) {
+  .pf details.case, .pf details.case .case-toggle, .pf details.case .case-toggle::before { transition: none; }
+}
+@media (max-width: 640px) {
+  .pf details.case > summary { align-items: flex-start; gap: 14px; padding: 18px 0; }
+  .pf details.case .case-title { font-size: 17px; }
+}

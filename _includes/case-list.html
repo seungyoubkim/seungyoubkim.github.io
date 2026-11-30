@@ -3,15 +3,31 @@
   Portfolio.html의 각 프로젝트에서 {% include case-list.html project="newrrow" %} 처럼 사용.
   사례는 _cases/ 폴더의 파일 하나가 사례 하나. 작성법은 _cases/_template.md 참고.
   - project: 사례가 펼쳐질 프로젝트 키
+  - title: "앞부분: 뒷부분" 형식이면 앞은 작은 글씨, 뒤는 제목으로 표시
+  - hook: 접힌 상태에 보이는 한 줄 소개 (없으면 summary)
+  - tags: 접힌 상태에 보이는 키워드 칩
 {%- endcomment -%}
 {%- assign key = include.project -%}
 {%- assign own = site.cases | where: "project", key | sort: "order" -%}
 {%- for c in own %}
+{%- assign parts = c.title | split: ": " %}
       <details class="case" id="case-{{ c.slug }}">
         <summary>
           <span class="case-sum">
+            {%- if parts.size > 1 %}
+            <span class="case-kicker">{{ parts[0] }}</span>
+            <span class="case-title">{{ parts[1] }}</span>
+            {%- else %}
             <span class="case-title">{{ c.title }}</span>
+            {%- endif %}
+            {%- if c.hook %}
+            <span class="case-hook">{{ c.hook }}</span>
+            {%- else %}
             <span class="case-sum-lead">{{ c.summary }}</span>
+            {%- endif %}
+            {%- if c.tags %}
+            <span class="case-tags">{% for t in c.tags %}<span>{{ t }}</span>{% endfor %}</span>
+            {%- endif %}
           </span>
           <span class="case-toggle" aria-hidden="true"></span>
         </summary>
