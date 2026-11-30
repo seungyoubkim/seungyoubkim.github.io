@@ -19,6 +19,8 @@
   --space-xl: 3rem;
   
   --max-width: 48rem;
+  --page-width: 68rem;     /* 상단 메뉴·푸터 폭 (포트폴리오와 동일) */
+  --content-width: 48rem;  /* 블로그 등 본문 폭: 한 줄 길이를 읽기 좋게 유지 */
   --line-height: 1.5;
   
   /* 5-level typography scale (1rem = 15px) */
@@ -77,10 +79,23 @@ body {
 }
 
 .container > div {
-  max-width: var(--max-width);
+  max-width: var(--page-width);
   width: 100%;
   margin: 0 auto;
   padding: 0 var(--space-xl) var(--space-xl);
+}
+
+/* 상단 메뉴·푸터는 페이지 폭을 쓰고, 본문은 읽기 좋은 폭으로 가운데 정렬 */
+.container > div > :not(.nav):not(.footer):not(script) {
+  max-width: var(--content-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* 한글이 단어 중간에서 줄바꿈되지 않도록 (긴 영문·URL은 필요할 때만 끊기) */
+.content {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 .nav {

@@ -2,7 +2,7 @@
 /* =========================================
    포트폴리오 메인 개편 (pf-)
    ========================================= */
-:root { --max-width: 68rem; }
+:root { --max-width: 68rem; --content-width: none; }  /* 포트폴리오는 본문도 페이지 폭 전체 사용 */
 
 .pf { font-size: 16px; color: var(--text); word-break: keep-all; overflow-wrap: break-word; }
 .pf p { margin: 0; }
