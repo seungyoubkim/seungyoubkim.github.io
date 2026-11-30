@@ -144,6 +144,29 @@
 }
 @media print {
   .pf-case:hover { transform: none; }
+
+  /* 프로젝트 메타: 역할은 한 줄로, 기술 스택은 다음 줄로 */
+  .pf-role { white-space: nowrap; }
+  .pf-role br { display: none; }
+  .pf-proj-meta .pf-stack { flex-basis: 100%; margin-top: 2px; }
+
+  /* 화면 조작용 요소는 인쇄하지 않음 (사례는 인쇄 시 자동으로 펼쳐짐) */
+  .pf-car-btn,
+  .pf details.case .case-toggle { display: none !important; }
+
+  /* 페이지 경계에서 제목·요소가 끊기지 않도록 */
+  .pf h2, .pf-company-head, .pf-proj-meta, .pf-proj-body h4,
+  .pf details.case .case-h, .pf details.case > summary { break-after: avoid; page-break-after: avoid; }
+  .pf-proj-body, .pf-proj-body h4, .pf details.case .case-body { break-before: avoid; page-break-before: avoid; }
+  .pf-gallery, .pf-result, .case-table tr, .case-diagram .row,
+  .pf details.case .case-body .simple-list li, .pf details.case > summary { break-inside: avoid; page-break-inside: avoid; }
+
+  /* 여백 정리 (그리드 대신 블록으로 흘려야 페이지 나눔 제어가 적용됨) */
+  .pf-proj { display: block; padding: 24px 0; }
+  .pf-proj-meta { margin-bottom: 12px; break-inside: avoid; page-break-inside: avoid; }
+  .pf details.case { margin-top: 12px; }
+  .pf details.case > summary { padding: 16px 0; }
+  .pf details.case:not([open]):hover { border-color: var(--border); border-left-color: var(--brand); }
 }
 
 @media (prefers-reduced-motion: reduce) { .pf-gallery.shift-next .product-image, .pf-gallery.shift-prev .product-image { animation: none; } }
