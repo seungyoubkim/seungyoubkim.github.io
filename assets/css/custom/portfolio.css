@@ -103,6 +103,7 @@
 .pf-plain { list-style: none; margin: 0; padding: 0; }
 .pf-plain li { font-size: 15.5px; color: var(--title); margin-bottom: 10px; display: flex; gap: 16px; }
 .pf-plain li span { color: var(--text); font-size: 14px; min-width: 130px; font-variant-numeric: tabular-nums; padding-top: 1px; }
+.pf-plain li small { margin-left: 8px; font-size: 14px; color: var(--text); }
 
 /* 사례 박스를 넓어진 폭에 맞춤 */
 .pf details.case { margin-top: 16px; }
