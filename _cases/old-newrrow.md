@@ -24,7 +24,7 @@ project_label: "신규 입사자 온보딩 앱"
 </div>
 
 <div class="case-section">
-  <h4 class="case-h">해결 전략 1. Flutter, Ionic, React Native 비교와 선정</h4>
+  <h4 class="case-h">해결 과정 1. Flutter, Ionic, React Native 비교와 선정</h4>
   <p>크로스 플랫폼 기술인 Flutter, Ionic, React Native를 후보로 두었습니다. Flutter는 Dart라는 새 언어를 익혀야 해 짧은 일정에서 학습 비용이 크다고 보고 먼저 제외했고, 남은 두 기술을 비교했습니다. 가장 큰 차이는 렌더링 방식이었습니다. <strong>Ionic은 웹 화면을 웹뷰로 띄우는 방식</strong>이고, <strong>React Native는 JavaScript로 작성한 컴포넌트를 플랫폼의 네이티브 UI로 렌더링</strong>하는 방식입니다.</p>
 
   <table class="case-table">
@@ -39,7 +39,7 @@ project_label: "신규 입사자 온보딩 앱"
 </div>
 
 <div class="case-section">
-  <h4 class="case-h">해결 전략 2. 웹 개발자 조직에 맞춘 React Native의 이점 활용</h4>
+  <h4 class="case-h">해결 과정 2. 웹 개발자 조직에 맞춘 React Native의 이점 활용</h4>
   <ul class="simple-list">
     <li><strong>React 역량과 JS 생태계 재사용:</strong> 컴포넌트와 훅 중심의 설계 방식, TypeScript, ESLint·Prettier 같은 도구를 웹과 똑같이 썼고, TanStack Query처럼 UI에 의존하지 않는 라이브러리도 그대로 활용했습니다. Fast Refresh로 저장 즉시 화면에 반영되는 개발 흐름도 웹과 비슷해, 앱 개발 경험 없이도 짧은 기간에 적응할 수 있었습니다.</li>
     <li><strong>네이티브 UI 렌더링:</strong> 코드는 JavaScript로 작성하지만 화면은 플랫폼의 네이티브 컴포넌트로 그려져, 스크롤과 제스처, 화면 전환에서 웹뷰보다 앱다운 사용감을 낼 수 있었습니다.</li>
