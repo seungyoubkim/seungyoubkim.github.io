@@ -1,0 +1,325 @@
+/* =========================================
+   1. 상단 프로필 영역 특화 스타일
+   ========================================= */
+.profile-container {
+  display: flex;
+  gap: var(--space-lg);
+  align-items: flex-start;
+  margin-top: var(--space-md); 
+}
+
+.profile-image {
+  flex-shrink: 0;
+  width: 220px;
+}
+
+.profile-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  display: block;
+  margin: 0;
+}
+
+.profile-text {
+  flex-grow: 1;
+}
+
+.profile-text .greeting {
+  color: var(--text);
+  font-size: var(--scale-base);
+  margin-bottom: var(--space-md);
+  font-weight: var(--weight-medium);
+}
+
+.profile-text p {
+  color: var(--text);
+  margin-bottom: var(--space-xs);
+  line-height: var(--line-height);
+  font-size: var(--scale-base);
+}
+
+/* 연락처 링크 밑줄 제거 및 색상 유지 */
+.profile-text p a {
+  text-decoration: none;
+  color: var(--text);
+  transition: color 0.2s ease;
+}
+
+.profile-text p a:hover {
+  color: var(--brand);
+}
+
+/* 모바일 환경 대응 반응형 레이아웃 */
+/* @media (max-width: 768px) {
+  .profile-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .profile-image {
+    width: 180px;
+  }
+} */
+
+
+/* =========================================
+   2. 공통 콘텐츠 섹션 스타일 (어디든 재사용 가능)
+   ========================================= */
+
+/* 공통 섹션 제목 (프로필, 이력서 모두 적용) */
+.section-title {
+  color: var(--brand) !important; 
+  font-size: var(--scale-lg);
+  font-weight: var(--weight-bold);
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-xs);
+  border-bottom: none !important; 
+}
+
+.content-section {
+  margin-top: var(--space-xl);
+  width: 100%;
+}
+
+/* 메인 아이템 (회사명, 학교명 등) */
+.content-item {
+  margin-bottom: var(--space-xl);
+}
+
+.item-title {
+  color: var(--title);
+  font-size: var(--scale-lg);
+  font-weight: var(--weight-bold);
+  margin-bottom: var(--space-xs);
+}
+
+.item-title-gray {
+    color: var(--text);
+    opacity: 0.7;
+}
+
+.item-subtitle {
+  color: var(--text);
+  font-size: var(--scale-base);
+  margin-bottom: var(--space-md);
+  opacity: 0.8;
+}
+
+.item-subtitle strong {
+  color: var(--title);
+  font-weight: var(--weight-bold);
+}
+
+/* 텍스트 위주의 심플한 리스트 (Skill, Education, 업무 성과 등) */
+.simple-list {
+  list-style-type: disc;
+  padding-left: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.simple-list li {
+  color: var(--text);
+  font-size: var(--scale-base);
+  line-height: var(--line-height);
+  margin-bottom: var(--space-xs);
+}
+
+/* 리스트 내 중첩 리스트 (하위 항목) */
+.simple-list .nested-list {
+  list-style-type: circle;
+  padding-left: var(--space-md);
+  margin-top: var(--space-xs);
+}
+
+/* 기간/날짜 표시용 (약간 흐리게) */
+.date-text {
+  color: var(--text);
+  opacity: 0.8;
+  margin-right: var(--space-xs);
+  font-weight: var(--weight-medium);
+}
+
+/* 서브 아이템 (특정 프로젝트나 상세 단위) */
+.sub-item {
+  margin-bottom: var(--space-md);
+}
+
+.sub-item-title {
+  color: var(--title);
+  font-size: var(--scale-base);
+  font-weight: var(--weight-bold);
+  margin-bottom: var(--space-xs);
+}
+
+.sub-item-desc {
+  color: var(--text);
+  font-size: var(--scale-sm);
+  margin-bottom: var(--space-xs);
+}
+
+.sub-item-tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+}
+
+.sub-item-tech-stack-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  background-color: var(--brand);
+  color: white;
+  border-radius: 20px;
+  font-size: var(--scale-xs);
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  line-height: 1.25;
+}
+
+/* 파일 다운로드 및 아이콘 링크 스타일 */
+.icon-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  text-decoration: none !important;
+  color: var(--title);
+  font-size: var(--scale-base);
+  font-weight: var(--weight-bold);
+  transition: color 0.2s ease;
+  margin-bottom: var(--space-xs);
+}
+
+.icon-link:hover {
+  color: var(--brand);
+}
+
+.icon-link svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  fill: currentColor;
+}
+
+.file-size {
+  color: var(--text);
+  font-weight: normal;
+  font-size: var(--scale-sm);
+  opacity: 0.6;
+  margin-left: 4px;
+}
+
+/* 섹션 간 구분선 */
+.content-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: var(--space-md) 0;
+}
+
+.product-image-box {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+}
+
+/* 기본 상태 (PC 화면): 꽉 차게 크롭 */
+.product-image {
+  width: 100%;
+  aspect-ratio: 16 / 10; /* 동일한 가로 직사각형 비율 강제 유지 */
+  object-fit: cover;     /* 여백 없이 꽉 채움 (위아래나 좌우가 살짝 잘릴 수 있음) */
+  
+  display: block;
+  margin: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--space-xs);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  cursor: pointer;
+}
+
+/* 모바일 화면 전용 클래스: 잘리지 않고 중앙에 쏙 들어가게 */
+.product-image.mobile {
+  object-fit: contain;          /* 이미지를 자르지 않고 원본 비율대로 축소 */
+  background-color: var(--bg2); /* 좌우에 남는 빈 공간을 서브 배경색으로 예쁘게 채움 */
+  padding: 8px;                /* 모바일 폰이 너무 위아래 테두리에 닿지 않도록 여백 부여 */
+}
+
+/* 마우스 올렸을 때 살짝 커지는 효과 */
+.product-image:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* --- 2. 확대 모달 창 스타일 --- */
+.image-modal {
+  /* display: none; 대신 항상 flex를 유지하되 투명하게 숨김 */
+  display: flex;
+  visibility: hidden;
+  opacity: 0;
+  
+  position: fixed;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(4px);
+  align-items: center;
+  justify-content: center;
+  
+  /* 배경이 서서히 나타나고 사라지도록 트랜지션 추가 */
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* 자바스크립트로 active 클래스가 붙었을 때 화면에 나타남 */
+.image-modal.active {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* 확대된 이미지 스타일 */
+.modal-content {
+  max-width: 90%;
+  max-height: 90vh;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  
+  /* keyframes 대신 transform을 활용해 더 부드럽게 커지도록 수정 */
+  transform: scale(0.95);
+  transition: transform 0.3s ease;
+}
+
+/* 모달이 활성화될 때 이미지도 살짝 커지는 효과 */
+.image-modal.active .modal-content {
+  transform: scale(1);
+}
+
+/* 닫기(X) 버튼 (SVG 최적화) */
+.modal-close {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+  width: 32px;  /* 아이콘 크기 조절 */
+  height: 32px; /* 아이콘 크기 조절 */
+  color: #ffffff; /* currentColor 속성에 의해 SVG 선 색상으로 적용됨 */
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+/* 상세 사례 링크 */
+.case-links {
+  font-size: var(--scale-sm);
+  color: var(--text);
+  margin-bottom: var(--space-sm);
+}
+.case-links a {
+  display: inline-block;
+  margin: 2px 4px 2px 0;
+  padding: 2px 10px;
+  border: 1px solid var(--brand);
+  border-radius: 20px;
+  color: var(--brand);
+  text-decoration: none;
+  font-size: var(--scale-xs);
+  font-weight: var(--weight-bold);
+}
+.case-links a:hover { background: var(--brand); color: #fff; }
