@@ -44,7 +44,7 @@ project_label: "기업용 채용 관리 솔루션"
   <div class="case-diagram">
     <div class="cap">기술서가 화면에 그려지는 과정</div>
     <div class="row">
-      <div class="box"><b>JSON 문서</b><span>Element(제목, 소제목, 목록, 문단)와 Text 속성(굵게, 강조, 밑줄, 링크)</span></div>
+      <div class="box"><b>JSON 문서</b><span>Element(제목, 소제목, 목록, 문단, 태그 같은 커스텀 노드)와 Text 속성(굵게, 강조, 밑줄, 링크)</span></div>
       <div class="box"><b>Element · Leaf 렌더러</b><span>노드 타입별 마크업과 클래스 정의</span></div>
       <div class="box"><b>화면</b><span>ATS 작성 화면, 잡다 기술서 화면</span></div>
     </div>
@@ -52,7 +52,7 @@ project_label: "기업용 채용 관리 솔루션"
 
   <ul class="simple-list">
     <li><strong>마크업과 스타일 통제:</strong> 렌더러가 노드 타입마다 마크업과 클래스를 정하기 때문에, 어느 제품에서 그려도 같은 DOM 구조와 스타일이 나오도록 맞출 수 있었습니다.</li>
-    <li><strong>타입 기반 확장:</strong> TypeScript로 노드 타입을 정의해, 새 서식은 노드 타입과 렌더러를 중심으로 일관되게 확장할 수 있도록 했습니다.</li>
+    <li><strong>타입 기반 확장:</strong> TypeScript로 노드 타입을 정의해, 새 서식은 노드 타입과 렌더러를 중심으로 일관되게 확장할 수 있도록 했습니다. 태그처럼 기본 서식에 없는 요소도 <strong>커스텀 노드</strong>로 추가했습니다.</li>
     <li><strong>단축키 지원:</strong> 굵게, 밑줄 같은 서식에 키보드 단축키를 연결해, 툴바를 거치지 않고 빠르게 편집할 수 있게 했습니다.</li>
   </ul>
 </div>

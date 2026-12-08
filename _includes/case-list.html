@@ -6,12 +6,13 @@
   - title: "앞부분: 뒷부분" 형식이면 앞은 작은 글씨, 뒤는 제목으로 표시
   - hook: 접힌 상태에 보이는 한 줄 소개 (없으면 summary)
   - tags: 접힌 상태에 보이는 키워드 칩
+  - default_open: true면 처음부터 펼친 상태로 표시
 {%- endcomment -%}
 {%- assign key = include.project -%}
 {%- assign own = site.cases | where: "project", key | sort: "order" -%}
 {%- for c in own %}
 {%- assign parts = c.title | split: ": " %}
-      <details class="case" id="case-{{ c.slug }}">
+      <details class="case" id="case-{{ c.slug }}"{% if c.default_open %} open{% endif %}>
         <summary>
           <span class="case-sum">
             {%- if parts.size > 1 %}

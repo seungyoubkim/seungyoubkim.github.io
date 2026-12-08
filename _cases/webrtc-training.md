@@ -5,6 +5,7 @@ hook: "발화 후 5~7초의 침묵을, 녹음 전송 구조를 바꿔 약 2초�
 tags: ["WebSocket", "스트리밍 STT", "Web Audio API"]
 project: newrrow
 order: 1
+default_open: true
 rank: 1
 short: "AI 롤플레잉 소통 훈련"
 highlight: "응답 지연 7초 → 2초"
