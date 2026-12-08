@@ -15,7 +15,7 @@ project_label: "LLM 기반 역량 교육 플랫폼"
 <div class="case-section">
   <h4 class="case-h">문제 정의</h4>
   <p>소통이 중요한 업무 상황을 실제 사람과 대화하듯 미리 연습해 볼 수 있도록, 브라우저의 카메라·마이크로 AI 인물과 대화하는 <strong>화상 통화 형태의 음성 대화</strong> 기능을 구현해야 했습니다. 그런데 구현하고 나니 사용자가 말을 마친 뒤 AI의 대답이 돌아오기까지 <strong>5~7초</strong>가 걸리는 현상이 발생했습니다. 실제 대화처럼 느껴지는 것이 핵심인 훈련에서, 이 침묵은 몰입을 가장 크게 깨뜨리는 문제였습니다.</p>
-  <p>구간별로 지연을 측정해 보니 <strong>STT(약 4초) → LLM(약 1초) → TTS(약 1초)</strong>가 발화 종료 후에야 순차적으로 시작되는 구조였습니다. 특히 녹음이 끝난 뒤 오디오 파일 전체를 업로드해 변환하는 STT 구간이 가장 큰 병목이었습니다.</p>
+  <p>구간별로 지연을 측정해 보니 <strong>STT 약 4초 → LLM 약 1초 → TTS 약 1초</strong>가 발화 종료 후에야 순차적으로 시작되는 구조였습니다. 특히 녹음이 끝난 뒤 오디오 파일 전체를 업로드해 변환하는 STT 구간이 가장 큰 병목이었습니다.</p>
 </div>
 
 <div class="case-diagram">
@@ -48,13 +48,13 @@ project_label: "LLM 기반 역량 교육 플랫폼"
 <div class="case-section">
   <h4 class="case-h">성과</h4>
   <ul class="simple-list">
-    <li>발화 후 응답까지 <strong>약 7초 → 약 2초, 지연 시간 약 70% 단축</strong> (백엔드와 함께 달성)</li>
+    <li>백엔드와 함께 발화 후 응답까지 <strong>약 7초 → 약 2초, 지연 시간 약 70% 단축</strong></li>
     <li>응답 대기가 사람 간 대화에 가까운 수준으로 줄어 훈련의 몰입도가 높아졌습니다.</li>
   </ul>
 </div>
 
 <div class="case-section">
   <h4 class="case-h">함께 해결한 문제. 무음 구간의 STT 환각</h4>
-  <p><strong>문제.</strong> 스트리밍 전송 이후, 사용자가 말하지 않은 구간에서도 STT 결과에 <strong>"아 아 아 아" 같은 의미 없는 텍스트</strong>가 생성됐습니다. 무음 구간의 배경 잡음까지 그대로 전송되면서, STT가 이를 발화로 인식한 환각(hallucination)이었습니다.</p>
+  <p><strong>문제.</strong> 스트리밍 전송 이후, 사용자가 말하지 않은 구간에서도 STT 결과에 <strong>"아 아 아 아" 같은 의미 없는 텍스트</strong>가 생성됐습니다. 무음 구간의 배경 잡음까지 그대로 전송되면서, STT가 이를 발화로 인식한 환각이었습니다.</p>
   <p><strong>해결.</strong> Web Audio API의 <strong>AnalyserNode로 마이크 입력 레벨을 실시간 측정</strong>하고, 임계값 이하 구간은 무음으로 판단해 전송하지 않는 <strong>노이즈 게이트</strong>를 적용했습니다. 그 결과 무음 구간에서 의미 없는 텍스트가 생성되는 현상이 크게 줄었습니다.</p>
 </div>

@@ -30,7 +30,7 @@ project_label: "LLM 기반 역량 교육 플랫폼"
   </div>
   <div class="cap">개선 후: 받는 대로 판단하고 그리기</div>
   <div class="row">
-    <div class="box"><b>스트림 수신</b><span>fetch 스트림(ReadableStream)으로 데이터를 조각 단위로 수신</span></div>
+    <div class="box"><b>스트림 수신</b><span>fetch 스트림으로 데이터를 조각 단위로 수신</span></div>
     <div class="box"><b>타입 판단</b><span>들어온 조각의 응답 타입 확인</span></div>
     <div class="box"><b>즉시 렌더링</b><span>텍스트는 받는 대로 출력, 그 외는 타입별 컴포넌트</span></div>
   </div>
@@ -47,9 +47,9 @@ project_label: "LLM 기반 역량 교육 플랫폼"
   <table class="case-table">
     <tr><th>응답 타입</th><th>화면에서의 처리</th></tr>
     <tr><td>텍스트 답변</td><td>마크다운 렌더러로 받는 대로 출력</td></tr>
-    <tr><td>진행 상태(trace)</td><td>본문이 오기 전, 에이전트가 지금 무엇을 처리하고 있는지 문구로 표시. 둘 다 없으면 로딩 애니메이션</td></tr>
+    <tr><td>진행 상태</td><td>본문이 오기 전, 에이전트가 지금 무엇을 처리하고 있는지 문구로 표시. 둘 다 없으면 로딩 애니메이션</td></tr>
     <tr><td>링크</td><td>답변 안의 링크를 해당 화면으로 이동하는 버튼으로 표시</td></tr>
-    <tr><td>추천 질문(follow-up)</td><td>마지막 답변 아래에 다음 질문 버튼으로 표시, 누르면 바로 전송</td></tr>
+    <tr><td>추천 질문</td><td>마지막 답변 아래에 다음 질문 버튼으로 표시, 누르면 바로 전송</td></tr>
     <tr><td>기능 응답</td><td>목표 추가, 회고 작성 이동처럼 타입에 맞는 전용 컴포넌트를 렌더링하고 사용자 입력을 받아 처리</td></tr>
   </table>
   <p>에이전트 알림도 같은 흐름에 연결해, 알림을 누르면 그 내용에 맞는 질문이 전송되며 대화가 시작되게 했습니다. 단순한 질의응답이 아니라, 제품 기능을 대화 안에서 이어서 사용할 수 있는 채팅이 됐습니다.</p>

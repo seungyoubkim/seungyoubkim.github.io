@@ -27,7 +27,7 @@ project_label: "기업용 채용 관리 솔루션"
   <p>에디터들을 조사해 보니 가장 큰 차이는 기능 목록이 아니라 <strong>작성한 내용을 어떤 형식으로 저장하느냐</strong>였습니다. 이 문제는 결국 같은 데이터를 여러 제품과 환경에서 같은 결과로 보여주는 것이었기 때문에, 저장 형식을 선정 기준으로 삼았습니다.</p>
 
   <table class="case-table">
-    <tr><th>기준</th><th>HTML 저장형 에디터 (스마트에디터류)</th><th>JSON 문서 모델 에디터 (노션·미디엄류)</th></tr>
+    <tr><th>기준</th><th>스마트에디터 같은 HTML 저장형 에디터</th><th>노션·미디엄 같은 JSON 문서 모델 에디터</th></tr>
     <tr><td>노출 환경 변화</td><td>HTML 문자열에 묶여, 웹 외 환경에서는 별도 파싱·변환이 필요</td><td>데이터와 표현이 분리돼, 환경에 맞는 렌더러만 만들면 같은 데이터를 그대로 사용</td></tr>
     <tr><td>다른 제품에서 쓰기</td><td>저장된 마크업·인라인 스타일이 노출 측 스타일과 충돌하기 쉬움</td><td>각 제품이 같은 렌더러로 마크업과 스타일을 통제</td></tr>
     <tr><td>확장성</td><td>에디터가 제공하는 서식과 플러그인 범위에 의존</td><td>블록 종류와 서식을 스키마로 직접 정의해 추가</td></tr>
@@ -44,7 +44,7 @@ project_label: "기업용 채용 관리 솔루션"
   <div class="case-diagram">
     <div class="cap">기술서가 화면에 그려지는 과정</div>
     <div class="row">
-      <div class="box"><b>JSON 문서</b><span>Element(제목, 소제목, 목록, 문단, 태그 같은 커스텀 노드)와 Text 속성(굵게, 강조, 밑줄, 링크)</span></div>
+      <div class="box"><b>JSON 문서</b><span>제목·소제목·목록·문단·커스텀 노드 등의 Element와 굵게·강조·밑줄·링크 같은 Text 속성</span></div>
       <div class="box"><b>Element · Leaf 렌더러</b><span>노드 타입별 마크업과 클래스 정의</span></div>
       <div class="box"><b>화면</b><span>ATS 작성 화면, 잡다 기술서 화면</span></div>
     </div>
