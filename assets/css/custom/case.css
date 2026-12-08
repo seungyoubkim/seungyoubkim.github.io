@@ -113,6 +113,9 @@
 .case-table td:first-child { color: var(--title); font-weight: var(--weight-bold); }
 .case-table tr.pick td { color: var(--title); }
 .case-table tr.pick td:first-child { color: var(--brand); }
+/* 첫 열이 짧은 표: 첫 열을 한 줄로 유지 */
+.case-table.nowrap-key th:first-child,
+.case-table.nowrap-key td:first-child { white-space: nowrap; padding-right: 24px; }
 
 .case-note {
   background: var(--bg2);

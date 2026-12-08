@@ -57,12 +57,12 @@ project_label: "세 프로젝트에 걸친 사례"
   <h4 class="case-h">해결 과정 2. 온보딩 앱: 서버 상태를 TanStack Query로 분리</h4>
   <p>ATS 구조에서는 서버 데이터도 Store에 담아 관리했기 때문에, <strong>로딩·에러 상태, 캐시, 다시 불러올 시점 같은 서버 동기화 로직을 Store마다 직접 구현</strong>해야 했고 비슷한 코드가 반복됐습니다. 온보딩 앱을 시작할 무렵에는 React Query(현 TanStack Query)가 널리 쓰이며 레퍼런스도 충분히 쌓여 있어, 이 문제를 개선할 수 있는 방법이라고 판단해 도입했습니다.</p>
 
-  <table class="case-table">
-    <tr><th>ATS의 MobX Store에서 직접 구현하던 것</th><th>TanStack Query가 대신하는 것</th></tr>
-    <tr><td>같은 데이터를 쓰는 화면마다 API 호출</td><td>같은 쿼리 키로 동시에 들어온 요청은 하나로 합치고, staleTime 동안은 캐시를 재사용해 여러 컴포넌트가 결과를 공유</td></tr>
-    <tr><td>Store마다 직접 만든 캐시</td><td>쿼리 키 단위 캐시. 다시 진입하면 캐시를 먼저 보여주고 백그라운드에서 최신화</td></tr>
-    <tr><td>수정 후 관련 데이터를 수동으로 다시 불러오기</td><td>mutation 이후 관련 쿼리를 invalidate해 자동 갱신</td></tr>
-    <tr><td>로딩·에러 상태, 재시도 코드</td><td>로딩·에러 상태 값과 자동 재시도 기본 제공, useInfiniteQuery로 무한 스크롤 지원</td></tr>
+  <table class="case-table nowrap-key">
+    <tr><th>구분</th><th>MobX Store에서 직접 구현</th><th>TanStack Query로 대체</th></tr>
+    <tr><td>중복 요청</td><td>같은 데이터를 쓰는 화면마다 각각 API 호출</td><td>같은 쿼리 키 요청은 하나로 합치고, staleTime 동안 캐시를 재사용해 결과 공유</td></tr>
+    <tr><td>캐시</td><td>Store마다 캐시를 직접 구현</td><td>쿼리 키 단위 캐시로, 재진입 시 캐시를 먼저 보여주고 백그라운드에서 최신화</td></tr>
+    <tr><td>수정 후 갱신</td><td>관련 데이터를 수동으로 다시 불러오기</td><td>mutation 이후 관련 쿼리를 invalidate해 자동 갱신</td></tr>
+    <tr><td>요청 상태</td><td>로딩·에러 상태와 재시도 코드를 Store마다 작성</td><td>로딩·에러 상태 값과 자동 재시도 기본 제공</td></tr>
   </table>
 
   <p>서버 상태를 분리하고 나니 클라이언트 전역 상태는 크게 줄었습니다. 남은 상태만을 위해 외부 라이브러리를 늘릴 이유는 없다고 판단해, 클라이언트 전역 상태는 <strong>Context API</strong>로 관리했습니다.</p>
