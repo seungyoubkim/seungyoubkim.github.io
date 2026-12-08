@@ -20,7 +20,7 @@
   
   --max-width: 48rem;
   --page-width: 68rem;     /* 상단 메뉴·푸터 폭 (포트폴리오와 동일) */
-  --content-width: 48rem;  /* 블로그 등 본문 폭: 한 줄 길이를 읽기 좋게 유지 */
+  --content-width: none;   /* 블로그 등 본문도 포트폴리오와 같은 페이지 폭 사용 */
   --line-height: 1.5;
   
   /* 5-level typography scale (1rem = 15px) */
