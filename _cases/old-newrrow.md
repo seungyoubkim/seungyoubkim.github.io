@@ -51,7 +51,7 @@ project_label: "신규 입사자 온보딩 앱"
 <div class="case-section">
   <h4 class="case-h">성과</h4>
   <ul class="simple-list">
-    <li>앱 개발자 없이 웹 프론트엔드 개발자 2명으로 시작해, <strong>iOS·Android 앱을 하나의 코드베이스로 개발</strong>했습니다.</li>
+    <li>앱 개발자 없이 웹 프론트엔드 개발자 2명으로 시작해, <strong>iOS·Android 앱을 하나의 코드베이스로</strong> 개발하고 약 3개월 만에 첫 버전을 출시했습니다.</li>
     <li>마이다스그룹 <strong>사내 신규 입사자 온보딩 프로그램에 도입</strong>되어, 총 100여 명이 온보딩 기간 동안 매일 사용했습니다.</li>
     <li>CodePush로 JS 영역의 수정을 <strong>스토어 심사 없이 실시간으로 배포</strong>해, 하루에도 여러 번 핫픽스를 반영하며 웹과 비슷한 속도로 대응했습니다.</li>
   </ul>
