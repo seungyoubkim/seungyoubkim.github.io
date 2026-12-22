@@ -1,11 +1,14 @@
 <div class="pf">
   <!-- 1. 소개 -->
-  <header class="pf-hero">
+  {%- comment -%} private=true로 불러오면 사진과 연락처를 뺀 제출용 화면 (pages/works.md) {%- endcomment %}
+  <header class="pf-hero{% if include.private %} pf-hero--text{% endif %}">
+    {%- unless include.private %}
     <img
       class="pf-photo"
       src="/assets/img/profile.jpg"
       alt="김승엽 프로필 사진"
     />
+    {%- endunless %}
     <div class="pf-hero-text">
       <p class="pf-hello">안녕하세요. 제품 개발하는 김승엽입니다.</p>
       <h2 class="pf-headline">8년차 프론트엔드 개발자</h2>
@@ -18,10 +21,12 @@
         <strong>LLM 기반 기능 개발</strong>과 AI 개발 도구의 사내 도입을
         주도했습니다.
       </p>
+      {%- unless include.private %}
       <div class="pf-contact">
         <a href="mailto:shas15@kakao.com">shas15@kakao.com</a>
         <a href="tel:+821071542156">010-7154-2156</a>
       </div>
+      {%- endunless %}
     </div>
   </header>
 

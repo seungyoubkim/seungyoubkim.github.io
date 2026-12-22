@@ -35,7 +35,7 @@
 
     <title>{%- if page.title -%}{{ page.title }} - {%- endif -%}{{ site.heading }}</title>
     <link rel="canonical" href="{{site.url}}{{page.url}}" />
-    {%- if site.apple_touch_icon -%}
+    {%- if site.apple_touch_icon and page.private != true -%}
     <link rel="apple-touch-icon" href="{{ site.baseurl }}{{ site.apple_touch_icon }}">
     {%- endif -%}
     {%- if site.favicon -%}
