@@ -11,6 +11,7 @@
 /* 소개 */
 .pf-hero { display: grid; grid-template-columns: 200px 1fr; gap: 40px; align-items: center; margin-top: 8px; }
 .pf-hero--text { grid-template-columns: 1fr; }
+.pf-hero--text .pf-summary { max-width: none; }
 .pf-photo { width: 200px; height: 240px; object-fit: cover; border-radius: 14px; display: block; margin: 0; }
 .pf-hello { font-size: 15px; }
 .pf-headline { font-size: 34px; line-height: 1.3; color: var(--title); font-weight: 700; margin: 6px 0 14px; letter-spacing: -0.02em; border: 0 !important; padding: 0; }
